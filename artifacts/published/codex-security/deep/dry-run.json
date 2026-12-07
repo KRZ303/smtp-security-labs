@@ -1,0 +1,34 @@
+{
+  "dryRun": true,
+  "repository": "repos/Nager.SmtpServerCore",
+  "target": {
+    "kind": "repository",
+    "paths": []
+  },
+  "mode": "deep",
+  "workers": 4,
+  "subagents": 3,
+  "stopAfterNoNew": 4,
+  "stopAfterConsecutiveErrors": 3,
+  "maxDiscoveryRuns": 12,
+  "maxTimeHours": 1,
+  "deepScanSources": {
+    "workers": "override",
+    "subagents": "override",
+    "stopAfterNoNew": "override",
+    "stopAfterConsecutiveErrors": "default",
+    "maxDiscoveryRuns": "override",
+    "maxTimeHours": "override"
+  },
+  "knowledgeBasePaths": [
+    "research/codex-security-knowledge.md"
+  ],
+  "outputDir": "artifacts/codex-security/deep/scan",
+  "authentication": {
+    "method": "stored_credentials",
+    "verified": false
+  },
+  "model": "gpt-5.6-sol",
+  "reasoningEffort": "xhigh",
+  "maxTimeMinutes": 60
+}

@@ -1,0 +1,90 @@
+artifacts/baseline/run-workspace/src/Nager.SmtpServerCore.Benchmarks/Nager.SmtpServerCore.Benchmarks.csproj : warning NU1902: Package 'System.Security.Cryptography.Pkcs' 10.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-2fmv-rv2c-59x7
+artifacts/baseline/run-workspace/src/Nager.SmtpServerCore.Benchmarks/Nager.SmtpServerCore.Benchmarks.csproj : warning NU1903: Package 'System.Security.Cryptography.Pkcs' 10.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-846f-f764-76mx
+// Validating benchmarks:
+// ***** BenchmarkRunner: Start   *****
+// ***** Found 1 benchmark(s) in total *****
+// ***** Building 1 exe(s) in Parallel: Start   *****
+// ***** Done, took 00:00:00 (0.02 sec)   *****
+// Found 1 benchmarks:
+//   ThroughputBenchmarks.Send1: Dry(Toolchain=InProcessEmitToolchain, IterationCount=1, LaunchCount=1, RunStrategy=ColdStart, UnrollFactor=1, WarmupCount=1)
+
+// **************************
+// Benchmark: ThroughputBenchmarks.Send1: Dry(Toolchain=InProcessEmitToolchain, IterationCount=1, LaunchCount=1, RunStrategy=ColdStart, UnrollFactor=1, WarmupCount=1)
+// *** Execute ***
+// Launch: 1 / 1
+// ! Failed to set up priority High for process System.Diagnostics.Process (Nager.SmtpServerCore.Benchmarks). Make sure you have the right permissions. Message: Permission denied
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.8
+// Runtime=.NET 10.0.15 (10.0.15, 10.0.1526.53008), Arm64 RyuJIT armv8.0-a
+// GC=Concurrent Workstation
+// HardwareIntrinsics=ArmBase+AdvSimd,AES,CRC32,DP,RDM,SHA1,SHA256 VectorSize=128
+// Job: Job-ZLOTRF(Toolchain=InProcessEmitToolchain, IterationCount=1, LaunchCount=1, RunStrategy=ColdStart, UnrollFactor=1, WarmupCount=1)
+
+WorkloadActual   1: 1 op, 24355416.00 ns, 24.3554 ms/op
+
+WorkloadResult   1: 1 op, 24355416.00 ns, 24.3554 ms/op
+// GC:  0 0 0 15072 1
+// Threading:  10 0 1
+
+
+Mean = 24.355 ms, StdErr = 0.000 ms (0.00%), N = 1, StdDev = 0.000 ms
+Min = 24.355 ms, Q1 = 24.355 ms, Median = 24.355 ms, Q3 = 24.355 ms, Max = 24.355 ms
+IQR = 0.000 ms, LowerFence = 24.355 ms, UpperFence = 24.355 ms
+ConfidenceInterval = [NaN ms; NaN ms] (CI 99.9%), Margin = NaN ms (NaN% of Mean)
+Skewness = NaN, Kurtosis = NaN, MValue = 2
+
+// ** Remained 0 (0,0%) benchmark(s) to run. Estimated finish 2026-12-07 8:12 (0h 0m from now) **
+// ***** BenchmarkRunner: Finish  *****
+
+// * Export *
+  BenchmarkDotNet.Artifacts/results/Nager.SmtpServerCore.Benchmarks.ThroughputBenchmarks-report.csv
+  BenchmarkDotNet.Artifacts/results/Nager.SmtpServerCore.Benchmarks.ThroughputBenchmarks-report-github.md
+  BenchmarkDotNet.Artifacts/results/Nager.SmtpServerCore.Benchmarks.ThroughputBenchmarks-report.html
+
+// * Detailed results *
+ThroughputBenchmarks.Send1: Dry(Toolchain=InProcessEmitToolchain, IterationCount=1, LaunchCount=1, RunStrategy=ColdStart, UnrollFactor=1, WarmupCount=1)
+Runtime = ; GC =
+Mean = 24.355 ms, StdErr = 0.000 ms (0.00%), N = 1, StdDev = 0.000 ms
+Min = 24.355 ms, Q1 = 24.355 ms, Median = 24.355 ms, Q3 = 24.355 ms, Max = 24.355 ms
+IQR = 0.000 ms, LowerFence = 24.355 ms, UpperFence = 24.355 ms
+ConfidenceInterval = [NaN ms; NaN ms] (CI 99.9%), Margin = NaN ms (NaN% of Mean)
+Skewness = NaN, Kurtosis = NaN, MValue = 2
+-------------------- Histogram --------------------
+[24.355 ms ; 24.355 ms) | @
+---------------------------------------------------
+
+// * Summary *
+
+BenchmarkDotNet v0.15.8, macOS 27.2.1 (26B131) [Darwin 27.2.0]
+Apple M2 Pro, 1 CPU, 10 logical and 10 physical cores
+.NET SDK 10.0.404
+  [Host] : .NET 10.0.15 (10.0.15, 10.0.1526.53008), Arm64 RyuJIT armv8.0-a
+
+Job=Dry  Toolchain=InProcessEmitToolchain  IterationCount=1
+LaunchCount=1  RunStrategy=ColdStart  UnrollFactor=1
+WarmupCount=1
+
+| Method | Mean     | Error | Allocated |
+|------- |---------:|------:|----------:|
+| Send1  | 24.36 ms |    NA |  14.72 KB |
+
+// * Warnings *
+MinIterationTime
+  ThroughputBenchmarks.Send1: Dry -> The minimum observed iteration time is 24.355ms which is very small. It's recommended to increase it to at least 100ms using more operations.
+
+// * Legends *
+  Mean      : Arithmetic mean of all measurements
+  Error     : Half of 99.9% confidence interval
+  Allocated : Allocated memory per single operation (managed only, inclusive, 1KB = 1024B)
+  1 ms      : 1 Millisecond (0.001 sec)
+
+// * Diagnostic Output - MemoryDiagnoser *
+
+
+// ***** BenchmarkRunner: End *****
+Run time: 00:00:00 (0.1 sec), executed benchmarks: 1
+
+Global total time: 00:00:00 (0.4 sec), executed benchmarks: 1
+// * Artifacts cleanup *
+Artifacts cleanup is finished

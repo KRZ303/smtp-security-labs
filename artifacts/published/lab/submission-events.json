@@ -1,0 +1,42 @@
+[
+  {
+    "eventName": "ready",
+    "profile": "submission",
+    "address": "::1",
+    "port": 56665,
+    "maxBytes": 16384,
+    "maxSessions": 4,
+    "commandSeconds": 2,
+    "sessionSeconds": 12,
+    "implicitTls": false,
+    "requireAuthentication": true,
+    "libraryVersion": "12.2.0.0"
+  },
+  {
+    "eventName": "message",
+    "bytes": 238,
+    "sha256": "2f8bbaa5f46e65bd71703a6d6a05c53a10687be745027300103aeb143d2209d4",
+    "recipientCount": 1,
+    "secure": true,
+    "authenticated": true
+  },
+  {
+    "eventName": "message",
+    "bytes": 238,
+    "sha256": "3a8f95e7f844ec41fd96b38c54f98b86ca1414057b87cba01f1fb08a82b40ef6",
+    "recipientCount": 1,
+    "secure": true,
+    "authenticated": true
+  },
+  {
+    "eventName": "stopped",
+    "started": 3,
+    "active": 0,
+    "peak": 2,
+    "completed": 3,
+    "cancelled": 0,
+    "faults": 0,
+    "cpuMs": 254.088,
+    "rssBytes": 72073216
+  }
+]

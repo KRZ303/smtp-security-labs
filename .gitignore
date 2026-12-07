@@ -1,0 +1,17 @@
+/repos/
+/artifacts/*
+!/artifacts/published/
+/tools/*
+!/tools/NuGet.Config
+**/bin/
+**/obj/
+**/__pycache__/
+.DS_Store
+*.pfx
+*.p12
+*.pem
+*.key
+*.snk
+.env
+.env.*
+*.user

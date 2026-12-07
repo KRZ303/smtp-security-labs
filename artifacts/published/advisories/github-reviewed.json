@@ -1,0 +1,2390 @@
+{
+  "url": "https://api.github.com/advisories?ecosystem=nuget&type=reviewed&affects=Nager.SmtpServerCore%2CSmtpServer%2CSystem.IO.Pipelines%2CMailKit%2CMimeKit%2CMicrosoft.NETCore.App.Runtime.osx-arm64%2CMicrosoft.NETCore.App.Runtime.linux-x64&per_page=100",
+  "requested_at_utc": "2026-12-07T07:07:17+00:00",
+  "status": 200,
+  "sha256_uncompressed_body": "674bc35b9e479211fe09aa2b1cda9b5577f49633b0e1662a8a90ee1bbf4ef2e1",
+  "records": [
+    {
+      "ghsa_id": "GHSA-ff4h-7rhj-jrjf",
+      "cve_id": "CVE-2026-118746",
+      "severity": "medium",
+      "html_url": "https://github.com/advisories/GHSA-ff4h-7rhj-jrjf",
+      "published_at": "2026-11-10T23:23:57Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 11.0.0-preview.1, < 11.0.0-preview.7.26381.103",
+          "first_patched_version": "11.0.0",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": "> 11.0.0-preview.7.26381.103, < 11.0.0",
+          "first_patched_version": "11.0.0",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 11.0.0-preview.1, < 11.0.0-preview.7.26381.103",
+          "first_patched_version": "11.0.0",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-3g4v-f5gv-c7xf",
+      "cve_id": "CVE-2026-109475",
+      "severity": "medium",
+      "html_url": "https://github.com/advisories/GHSA-3g4v-f5gv-c7xf",
+      "published_at": "2026-11-10T23:22:54Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 8.0.0-0, <= 8.0.33",
+          "first_patched_version": "8.0.34",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 8.0.0-0, <= 8.0.33",
+          "first_patched_version": "8.0.34",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 9.0.0-0, <= 9.0.22",
+          "first_patched_version": "9.0.23",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 9.0.0-0, <= 9.0.22",
+          "first_patched_version": "9.0.23",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 10.0.0-0, <= 10.0.14",
+          "first_patched_version": "10.0.15",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 10.0.0-0, <= 10.0.14",
+          "first_patched_version": "10.0.15",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 11.0.0-preview.1.26104.118, <= 11.0.0-rc.3.26522.148",
+          "first_patched_version": "11.0.0",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 11.0.0-preview.1.26104.118, <= 11.0.0-rc.3.26522.148",
+          "first_patched_version": "11.0.0",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-cpw3-h88j-9f6x",
+      "cve_id": "CVE-2026-120796",
+      "severity": "medium",
+      "html_url": "https://github.com/advisories/GHSA-cpw3-h88j-9f6x",
+      "published_at": "2026-11-10T23:21:36Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 11.0.0-preview.1.26104.118, <= 11.0.0-rc.3.26522.148",
+          "first_patched_version": "11.0.0",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 11.0.0-preview.1.26104.118, <= 11.0.0-rc.3.26522.148",
+          "first_patched_version": "11.0.0",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-p3jp-9v83-76w9",
+      "cve_id": null,
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-p3jp-9v83-76w9",
+      "published_at": "2026-11-03T17:33:48Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, < 8.0.33",
+          "first_patched_version": "8.0.33",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, < 8.0.33",
+          "first_patched_version": "8.0.33",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, < 9.0.22",
+          "first_patched_version": "9.0.22",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, < 9.0.22",
+          "first_patched_version": "9.0.22",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, < 10.0.14",
+          "first_patched_version": "10.0.14",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, < 10.0.14",
+          "first_patched_version": "10.0.14",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148",
+          "first_patched_version": "11.0.0-rc.3.26522.148",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148",
+          "first_patched_version": "11.0.0-rc.3.26522.148",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-w6wh-p4g7-mpj2",
+      "cve_id": "CVE-2026-96225",
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-w6wh-p4g7-mpj2",
+      "published_at": "2026-10-13T20:51:51Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.31",
+          "first_patched_version": "8.0.32",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.31",
+          "first_patched_version": "8.0.32",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.12",
+          "first_patched_version": "10.0.13",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.12",
+          "first_patched_version": "10.0.13",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 11.0.0-preview.1, <= 11.0.0-rc.1",
+          "first_patched_version": "11.0.0-rc.2",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 11.0.0-preview.1, <= 11.0.0-rc.1",
+          "first_patched_version": "11.0.0-rc.2",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.20",
+          "first_patched_version": "9.0.21",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.20",
+          "first_patched_version": "9.0.21",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-2j93-m82w-73j2",
+      "cve_id": "CVE-2026-96231",
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-2j93-m82w-73j2",
+      "published_at": "2026-10-13T20:44:11Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.31",
+          "first_patched_version": "8.0.32",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.31",
+          "first_patched_version": "8.0.32",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.12",
+          "first_patched_version": "10.0.13",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.12",
+          "first_patched_version": "10.0.13",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.20",
+          "first_patched_version": "9.0.21",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.20",
+          "first_patched_version": "9.0.21",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 11.0.0-preview.1, <= 11.0.0-rc.1",
+          "first_patched_version": "11.0.0-rc.2",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 11.0.0-preview.1, <= 11.0.0-rc.1",
+          "first_patched_version": "11.0.0-rc.2",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-wxxw-5cvc-53j7",
+      "cve_id": "CVE-2026-66822",
+      "severity": "medium",
+      "html_url": "https://github.com/advisories/GHSA-wxxw-5cvc-53j7",
+      "published_at": "2026-10-13T20:41:40Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.20",
+          "first_patched_version": "9.0.21",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.20",
+          "first_patched_version": "9.0.21",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 11.0.0-preview.1, <= 11.0.0-rc.1",
+          "first_patched_version": "11.0.0-rc.2",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 11.0.0-preview.1, <= 11.0.0-rc.1",
+          "first_patched_version": "11.0.0-rc.2",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.12",
+          "first_patched_version": "10.0.13",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.12",
+          "first_patched_version": "10.0.13",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.31",
+          "first_patched_version": "8.0.32",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.31",
+          "first_patched_version": "8.0.32",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-3rxq-g8rj-r2cf",
+      "cve_id": "CVE-2026-69651",
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-3rxq-g8rj-r2cf",
+      "published_at": "2026-10-13T20:32:47Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.20",
+          "first_patched_version": "9.0.21",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.20",
+          "first_patched_version": "9.0.21",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 11.0.0-preview.1, <= 11.0.0-rc.1",
+          "first_patched_version": "11.0.0-rc.2",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 11.0.0-preview.1, <= 11.0.0-rc.1",
+          "first_patched_version": "11.0.0-rc.2",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.12",
+          "first_patched_version": "10.0.13",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.12",
+          "first_patched_version": "10.0.13",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.31",
+          "first_patched_version": "8.0.32",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.31",
+          "first_patched_version": "8.0.32",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-87vj-4hqv-22p9",
+      "cve_id": "CVE-2026-96233",
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-87vj-4hqv-22p9",
+      "published_at": "2026-10-13T20:25:37Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.12",
+          "first_patched_version": "10.0.13",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.12",
+          "first_patched_version": "10.0.13",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 11.0.0-preview.1, <= 11.0.0-rc.1",
+          "first_patched_version": "11.0.0-rc.2",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 11.0.0-preview.1, <= 11.0.0-rc.1",
+          "first_patched_version": "11.0.0-rc.2",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.20",
+          "first_patched_version": "9.0.21",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.20",
+          "first_patched_version": "9.0.21",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.31",
+          "first_patched_version": "8.0.32",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.31",
+          "first_patched_version": "8.0.32",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-mc4q-93x5-f6hj",
+      "cve_id": "CVE-2026-58280",
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-mc4q-93x5-f6hj",
+      "published_at": "2026-10-13T20:01:59Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.20",
+          "first_patched_version": "9.0.21",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.20",
+          "first_patched_version": "9.0.21",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.31",
+          "first_patched_version": "8.0.32",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.31",
+          "first_patched_version": "8.0.32",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.12",
+          "first_patched_version": "10.0.13",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.12",
+          "first_patched_version": "10.0.13",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 11.0.0-preview.1, <= 11.0.0-rc.1",
+          "first_patched_version": "11.0.0-rc.2",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 11.0.0-preview.1, <= 11.0.0-rc.1",
+          "first_patched_version": "11.0.0-rc.2",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-fqpq-cx42-9jmm",
+      "cve_id": "CVE-2026-70194",
+      "severity": "medium",
+      "html_url": "https://github.com/advisories/GHSA-fqpq-cx42-9jmm",
+      "published_at": "2026-10-13T20:00:42Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 11.0.0-preview.1, <= 11.0.0-rc.1",
+          "first_patched_version": "11.0.0-rc.2",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 11.0.0-preview.1, <= 11.0.0-rc.1",
+          "first_patched_version": "11.0.0-rc.2",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-9mr8-pwpw-3j2w",
+      "cve_id": "CVE-2026-62909",
+      "severity": "medium",
+      "html_url": "https://github.com/advisories/GHSA-9mr8-pwpw-3j2w",
+      "published_at": "2026-08-11T19:04:21Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.10",
+          "first_patched_version": "10.0.11",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.10",
+          "first_patched_version": "10.0.11",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.18",
+          "first_patched_version": "9.0.19",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.18",
+          "first_patched_version": "9.0.19",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.29",
+          "first_patched_version": "8.0.30",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.29",
+          "first_patched_version": "8.0.30",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-m93f-wj8c-rp8p",
+      "cve_id": "CVE-2026-62901",
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-m93f-wj8c-rp8p",
+      "published_at": "2026-08-11T18:53:55Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.10",
+          "first_patched_version": "10.0.11",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.10",
+          "first_patched_version": "10.0.11",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.18",
+          "first_patched_version": "9.0.19",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.18",
+          "first_patched_version": "9.0.19",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.29",
+          "first_patched_version": "8.0.30",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.29",
+          "first_patched_version": "8.0.30",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-r6mh-95jw-g7qg",
+      "cve_id": "CVE-2026-62899",
+      "severity": "medium",
+      "html_url": "https://github.com/advisories/GHSA-r6mh-95jw-g7qg",
+      "published_at": "2026-08-11T18:40:35Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.10",
+          "first_patched_version": "10.0.11",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.10",
+          "first_patched_version": "10.0.11",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.18",
+          "first_patched_version": "9.0.19",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.18",
+          "first_patched_version": "9.0.19",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.29",
+          "first_patched_version": "8.0.30",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.29",
+          "first_patched_version": "8.0.30",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-wp74-jgxh-gv4q",
+      "cve_id": "CVE-2026-50651",
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-wp74-jgxh-gv4q",
+      "published_at": "2026-07-20T23:02:43Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.9",
+          "first_patched_version": "10.0.10",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.9",
+          "first_patched_version": "10.0.10",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.17",
+          "first_patched_version": "9.0.18",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.17",
+          "first_patched_version": "9.0.18",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.28",
+          "first_patched_version": "8.0.29",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.28",
+          "first_patched_version": "8.0.29",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-74jp-vm22-8q8x",
+      "cve_id": "CVE-2026-50659",
+      "severity": "medium",
+      "html_url": "https://github.com/advisories/GHSA-74jp-vm22-8q8x",
+      "published_at": "2026-07-20T23:02:29Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.9",
+          "first_patched_version": "10.0.10",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.9",
+          "first_patched_version": "10.0.10",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.17",
+          "first_patched_version": "9.0.18",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.17",
+          "first_patched_version": "9.0.18",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.28",
+          "first_patched_version": "8.0.29",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.28",
+          "first_patched_version": "8.0.29",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-qvw7-jm5c-6hqw",
+      "cve_id": "CVE-2026-50528",
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-qvw7-jm5c-6hqw",
+      "published_at": "2026-07-20T22:52:09Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.9",
+          "first_patched_version": "10.0.10",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.9",
+          "first_patched_version": "10.0.10",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.17",
+          "first_patched_version": "9.0.18",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.17",
+          "first_patched_version": "9.0.18",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.28",
+          "first_patched_version": "8.0.29",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.28",
+          "first_patched_version": "8.0.29",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-w7cw-xp7h-6j5j",
+      "cve_id": "CVE-2026-50524",
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-w7cw-xp7h-6j5j",
+      "published_at": "2026-07-20T22:47:26Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.9",
+          "first_patched_version": "10.0.10",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.9",
+          "first_patched_version": "10.0.10",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.17",
+          "first_patched_version": "9.0.18",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.17",
+          "first_patched_version": "9.0.18",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.28",
+          "first_patched_version": "8.0.29",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.28",
+          "first_patched_version": "8.0.29",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-cvvh-rhrc-wg4q",
+      "cve_id": "CVE-2026-47302",
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-cvvh-rhrc-wg4q",
+      "published_at": "2026-07-20T22:42:04Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.9",
+          "first_patched_version": "10.0.10",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.9",
+          "first_patched_version": "10.0.10",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.17",
+          "first_patched_version": "9.0.18",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.17",
+          "first_patched_version": "9.0.18",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.28",
+          "first_patched_version": "8.0.29",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.28",
+          "first_patched_version": "8.0.29",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-rp2p-6cmp-jxj9",
+      "cve_id": "CVE-2026-57108",
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-rp2p-6cmp-jxj9",
+      "published_at": "2026-07-20T22:41:42Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.9",
+          "first_patched_version": "10.0.10",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.9",
+          "first_patched_version": "10.0.10",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.17",
+          "first_patched_version": "9.0.18",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.17",
+          "first_patched_version": "9.0.18",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.28",
+          "first_patched_version": "8.0.29",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.28",
+          "first_patched_version": "8.0.29",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-7q4v-2mr6-5gpx",
+      "cve_id": "CVE-2026-45491",
+      "severity": "medium",
+      "html_url": "https://github.com/advisories/GHSA-7q4v-2mr6-5gpx",
+      "published_at": "2026-06-16T14:33:40Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.27",
+          "first_patched_version": "8.0.28",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.16",
+          "first_patched_version": "9.0.17",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.8",
+          "first_patched_version": "10.0.9",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.27",
+          "first_patched_version": "8.0.28",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.16",
+          "first_patched_version": "9.0.17",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.8",
+          "first_patched_version": "10.0.9",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-9j88-vvj5-vhgr",
+      "cve_id": "CVE-2026-41319",
+      "severity": "medium",
+      "html_url": "https://github.com/advisories/GHSA-9j88-vvj5-vhgr",
+      "published_at": "2026-04-18T01:13:46Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "MailKit"
+          },
+          "vulnerable_version_range": "< 4.16.0",
+          "first_patched_version": "4.16.0",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-vmwf-m9c5-3jvc",
+      "cve_id": "CVE-2026-32178",
+      "severity": "low",
+      "html_url": "https://github.com/advisories/GHSA-vmwf-m9c5-3jvc",
+      "published_at": "2026-04-14T23:27:52Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.5",
+          "first_patched_version": "10.0.6",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.5",
+          "first_patched_version": "10.0.6",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.14",
+          "first_patched_version": "9.0.15",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.14",
+          "first_patched_version": "9.0.15",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.25",
+          "first_patched_version": "8.0.26",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.25",
+          "first_patched_version": "8.0.26",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-73j8-2gch-69rq",
+      "cve_id": "CVE-2026-26127",
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-73j8-2gch-69rq",
+      "published_at": "2026-03-11T21:11:44Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.13",
+          "first_patched_version": "9.0.14",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.13",
+          "first_patched_version": "9.0.14",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.3",
+          "first_patched_version": "10.0.4",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.3",
+          "first_patched_version": "10.0.4",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-crjq-wm6x-6qx7",
+      "cve_id": "CVE-2026-26131",
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-crjq-wm6x-6qx7",
+      "published_at": "2026-03-11T19:53:24Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.3",
+          "first_patched_version": "10.0.4",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-387c-qmrw-59qv",
+      "cve_id": null,
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-387c-qmrw-59qv",
+      "published_at": "2026-03-10T18:31:21Z",
+      "withdrawn_at": "2026-03-11T18:54:29Z",
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 10.0.0, <= 10.0.3",
+          "first_patched_version": "10.0.4",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-g7hc-96xr-gvvx",
+      "cve_id": "CVE-2026-30227",
+      "severity": "medium",
+      "html_url": "https://github.com/advisories/GHSA-g7hc-96xr-gvvx",
+      "published_at": "2026-03-05T21:50:44Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "MimeKit"
+          },
+          "vulnerable_version_range": "<= 4.15.0",
+          "first_patched_version": "4.15.1",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-gwq6-fmvp-qp68",
+      "cve_id": "CVE-2025-55248",
+      "severity": "medium",
+      "html_url": "https://github.com/advisories/GHSA-gwq6-fmvp-qp68",
+      "published_at": "2025-10-15T17:39:03Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.9",
+          "first_patched_version": "9.0.10",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.9",
+          "first_patched_version": "9.0.10",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.20",
+          "first_patched_version": "8.0.21",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.20",
+          "first_patched_version": "8.0.21",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-266m-wp2v-x7mq",
+      "cve_id": "CVE-2025-30399",
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-266m-wp2v-x7mq",
+      "published_at": "2025-06-11T14:48:29Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.5",
+          "first_patched_version": "9.0.6",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, <= 9.0.5",
+          "first_patched_version": "9.0.6",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.16",
+          "first_patched_version": "8.0.17",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.16",
+          "first_patched_version": "8.0.17",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-gjf6-3w4p-7xfh",
+      "cve_id": "CVE-2025-21176",
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-gjf6-3w4p-7xfh",
+      "published_at": "2025-01-14T19:46:14Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, < 9.0.1",
+          "first_patched_version": "9.0.1",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, < 9.0.1",
+          "first_patched_version": "9.0.1",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, < 8.0.12",
+          "first_patched_version": "8.0.12",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, < 8.0.12",
+          "first_patched_version": "8.0.12",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-jjcv-wr2g-4rv4",
+      "cve_id": "CVE-2025-21172",
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-jjcv-wr2g-4rv4",
+      "published_at": "2025-01-14T19:44:47Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, < 9.0.1",
+          "first_patched_version": "9.0.1",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, < 9.0.1",
+          "first_patched_version": "9.0.1",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, < 8.0.12",
+          "first_patched_version": "8.0.12",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, < 8.0.12",
+          "first_patched_version": "8.0.12",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-p54p-p3qm-8vgj",
+      "cve_id": "CVE-2025-21171",
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-p54p-p3qm-8vgj",
+      "published_at": "2025-01-14T19:43:16Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, < 9.0.1",
+          "first_patched_version": "9.0.1",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 9.0.0, < 9.0.1",
+          "first_patched_version": "9.0.1",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-3r34-r6w3-fqp6",
+      "cve_id": "CVE-2024-38167",
+      "severity": "medium",
+      "html_url": "https://github.com/advisories/GHSA-3r34-r6w3-fqp6",
+      "published_at": "2024-08-13T19:26:10Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, < 8.0.8",
+          "first_patched_version": "8.0.8",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, < 8.0.8",
+          "first_patched_version": "8.0.8",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-gmc6-fwg3-75m5",
+      "cve_id": null,
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-gmc6-fwg3-75m5",
+      "published_at": "2024-07-11T17:42:20Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "MimeKit"
+          },
+          "vulnerable_version_range": ">= 3.0.0, < 4.7.1",
+          "first_patched_version": "4.7.1",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-447r-wph3-92pm",
+      "cve_id": "CVE-2024-38095",
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-447r-wph3-92pm",
+      "published_at": "2024-07-09T21:14:53Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.6",
+          "first_patched_version": "8.0.7",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 6.0.0, <= 6.0.31",
+          "first_patched_version": "6.0.32",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.6",
+          "first_patched_version": "8.0.7",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 6.0.0, <= 6.0.31",
+          "first_patched_version": "6.0.32",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-7fcr-8qw6-92fr",
+      "cve_id": "CVE-2024-30045",
+      "severity": "medium",
+      "html_url": "https://github.com/advisories/GHSA-7fcr-8qw6-92fr",
+      "published_at": "2024-05-14T20:30:57Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.4",
+          "first_patched_version": "8.0.5",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.4",
+          "first_patched_version": "8.0.5",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 7.0.0, <= 7.0.18",
+          "first_patched_version": "7.0.19",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 7.0.0, <= 7.0.18",
+          "first_patched_version": "7.0.19",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-5fxj-whcv-crrc",
+      "cve_id": "CVE-2024-21392",
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-5fxj-whcv-crrc",
+      "published_at": "2024-03-12T20:07:59Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.2",
+          "first_patched_version": "8.0.3",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 8.0.0, <= 8.0.2",
+          "first_patched_version": "8.0.3",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 7.0.0-preview.1.22076.8, <= 7.0.16",
+          "first_patched_version": "7.0.17",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 7.0.0-preview.1.22076.8, <= 7.0.16",
+          "first_patched_version": "7.0.17",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-h3hv-63q5-jgpr",
+      "cve_id": "CVE-2023-36799",
+      "severity": "medium",
+      "html_url": "https://github.com/advisories/GHSA-h3hv-63q5-jgpr",
+      "published_at": "2023-09-12T19:57:06Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 7.0.0, <= 7.0.10",
+          "first_patched_version": "7.0.11",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 6.0.0, <= 6.0.21",
+          "first_patched_version": "6.0.22",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-x469-cv7m-77r9",
+      "cve_id": "CVE-2023-33128",
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-x469-cv7m-77r9",
+      "published_at": "2023-06-14T17:17:02Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 7.0.0, <= 7.0.5",
+          "first_patched_version": "7.0.7",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 7.0.0, <= 7.0.5",
+          "first_patched_version": "7.0.7",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-555c-2p6r-68mm",
+      "cve_id": "CVE-2023-29331",
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-555c-2p6r-68mm",
+      "published_at": "2023-06-14T17:08:54Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 6.0.0, <= 6.0.16",
+          "first_patched_version": "6.0.18",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 7.0.0, <= 7.0.5",
+          "first_patched_version": "7.0.7",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 6.0.0, <= 6.0.16",
+          "first_patched_version": "6.0.18",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 7.0.0, <= 7.0.5",
+          "first_patched_version": "7.0.7",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-jx7q-xxmw-44vf",
+      "cve_id": "CVE-2023-24936",
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-jx7q-xxmw-44vf",
+      "published_at": "2023-06-14T17:04:29Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 7.0.0, <= 7.0.5",
+          "first_patched_version": "7.0.7",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 7.0.0, <= 7.0.5",
+          "first_patched_version": "7.0.7",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 6.0.0, <= 6.0.16",
+          "first_patched_version": "6.0.18",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 6.0.0, <= 6.0.16",
+          "first_patched_version": "6.0.18",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-8f7f-vqg5-jrv9",
+      "cve_id": "CVE-2023-21538",
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-8f7f-vqg5-jrv9",
+      "published_at": "2023-01-10T22:43:38Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 6.0.0, < 6.0.13",
+          "first_patched_version": "6.0.13",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NetCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 6.0.0, < 6.0.13",
+          "first_patched_version": "6.0.13",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-rh58-r7jh-xhx3",
+      "cve_id": "CVE-2021-26423",
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-rh58-r7jh-xhx3",
+      "published_at": "2022-10-25T17:33:12Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 3.1.0, < 3.1.18",
+          "first_patched_version": "3.1.18",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 5.0.0, < 5.0.9",
+          "first_patched_version": "5.0.9",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-vgwq-hfqc-58wv",
+      "cve_id": "CVE-2021-34485",
+      "severity": "medium",
+      "html_url": "https://github.com/advisories/GHSA-vgwq-hfqc-58wv",
+      "published_at": "2022-10-20T21:34:09Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 3.1.0, < 3.1.18",
+          "first_patched_version": "3.1.18",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 5.0.0, < 5.0.9",
+          "first_patched_version": "5.0.9",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-c6w8-7mp3-34j9",
+      "cve_id": "CVE-2022-24512",
+      "severity": "medium",
+      "html_url": "https://github.com/advisories/GHSA-c6w8-7mp3-34j9",
+      "published_at": "2022-10-18T21:46:08Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 3.0.0, < 3.1.23",
+          "first_patched_version": "3.1.23",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 5.0.0, < 5.0.15",
+          "first_patched_version": "5.0.15",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 6.0.0, < 6.0.3",
+          "first_patched_version": "6.0.3",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 6.0.0, < 6.0.3",
+          "first_patched_version": "6.0.3",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-3gp9-h8hw-pxpw",
+      "cve_id": "CVE-2021-1721",
+      "severity": "medium",
+      "html_url": "https://github.com/advisories/GHSA-3gp9-h8hw-pxpw",
+      "published_at": "2022-05-24T17:43:10Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 3.1.0, < 3.1.12",
+          "first_patched_version": "3.1.12",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 5.0.0, < 5.0.3",
+          "first_patched_version": "5.0.3",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-5v8v-66v8-mwm7",
+      "cve_id": "CVE-2020-8927",
+      "severity": "medium",
+      "html_url": "https://github.com/advisories/GHSA-5v8v-66v8-mwm7",
+      "published_at": "2022-05-24T17:28:21Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 3.0.0, < 3.1.23",
+          "first_patched_version": "3.1.23",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 5.0.0, < 5.0.15",
+          "first_patched_version": "5.0.15",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 6.0.0, < 6.0.3",
+          "first_patched_version": "6.0.3",
+          "vulnerable_functions": []
+        },
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.osx-arm64"
+          },
+          "vulnerable_version_range": ">= 6.0.0, < 6.0.3",
+          "first_patched_version": "6.0.3",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-g5vf-38cp-4px9",
+      "cve_id": "CVE-2020-1147",
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-g5vf-38cp-4px9",
+      "published_at": "2022-05-24T17:22:57Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 3.1.0, < 3.1.6",
+          "first_patched_version": "3.1.6",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-3w5p-jhp5-c29q",
+      "cve_id": "CVE-2020-1108",
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-3w5p-jhp5-c29q",
+      "published_at": "2022-05-24T17:18:28Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64"
+          },
+          "vulnerable_version_range": ">= 3.1.0, < 3.1.4",
+          "first_patched_version": "3.1.4",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "ghsa_id": "GHSA-j378-6mmw-hqfr",
+      "cve_id": "CVE-2018-8409",
+      "severity": "high",
+      "html_url": "https://github.com/advisories/GHSA-j378-6mmw-hqfr",
+      "published_at": "2018-10-16T19:56:38Z",
+      "withdrawn_at": null,
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "nuget",
+            "name": "System.IO.Pipelines"
+          },
+          "vulnerable_version_range": "= 4.5.0",
+          "first_patched_version": "4.5.1",
+          "vulnerable_functions": []
+        }
+      ]
+    }
+  ],
+  "record_count": 50
+}

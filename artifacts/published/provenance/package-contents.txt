@@ -1,0 +1,15 @@
+Archive:  artifacts/provenance/nager.smtpservercore.12.2.0.nupkg
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+      510  06-19-2026 12:33   _rels/.rels
+     1259  06-19-2026 12:33   Nager.SmtpServerCore.nuspec
+     1105  06-19-2026 12:32   LICENSE
+   112640  06-19-2026 12:32   lib/net10.0/Nager.SmtpServerCore.dll
+   178803  06-19-2026 12:32   lib/net10.0/Nager.SmtpServerCore.xml
+   111616  06-19-2026 12:32   lib/netstandard2.1/Nager.SmtpServerCore.dll
+   178803  06-19-2026 12:32   lib/netstandard2.1/Nager.SmtpServerCore.xml
+      588  06-19-2026 12:33   [Content_Types].xml
+      779  06-19-2026 12:33   package/services/metadata/core-properties/4955777a0c6d4d38b4ed116acb7bc756.psmdcp
+    12980  06-19-2026 05:33   .signature.p7s
+---------                     -------
+   599083                     10 files

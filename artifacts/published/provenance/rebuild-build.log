@@ -1,0 +1,12 @@
+  Determining projects to restore...
+  Restored artifacts/provenance/rebuild-workspace/src/Nager.SmtpServerCore/Nager.SmtpServerCore.csproj (in 99 ms).
+  Nager.SmtpServerCore -> artifacts/provenance/rebuild-workspace/src/Nager.SmtpServerCore/bin/Release/netstandard2.1/Nager.SmtpServerCore.dll
+  Nager.SmtpServerCore -> artifacts/provenance/rebuild-workspace/src/Nager.SmtpServerCore/bin/Release/net10.0/Nager.SmtpServerCore.dll
+  The package Nager.SmtpServerCore.12.2.0 is missing a readme. Go to https://aka.ms/nuget/authoring-best-practices/readme to learn why package readmes are important.
+  Successfully created package 'artifacts/provenance/rebuild-workspace/src/Nager.SmtpServerCore/bin/Release/Nager.SmtpServerCore.12.2.0.nupkg'.
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.13

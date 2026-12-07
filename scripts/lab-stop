@@ -1,0 +1,13 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+pid=${1:-}
+if [[ ! "$pid" =~ ^[1-9][0-9]*$ ]]; then
+    echo "Usage: scripts/lab-stop <lab process ID>" >&2
+    exit 2
+fi
+expected="$PWD/tools/dotnet/dotnet $PWD/lab/bin/Release/net10.0/SmtpLab.dll "
+case "$(ps -p "$pid" -o command=)" in
+    "$expected"*) kill -TERM "$pid" ;;
+    *) echo "PID does not identify this lab." >&2; exit 1 ;;
+esac

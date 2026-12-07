@@ -1,0 +1,19 @@
+{
+  "dryRun": true,
+  "repository": "repos/Nager.SmtpServerCore",
+  "target": {
+    "kind": "repository",
+    "paths": []
+  },
+  "mode": "standard",
+  "knowledgeBasePaths": [
+    "research/codex-security-knowledge.md"
+  ],
+  "outputDir": "artifacts/codex-security/standard/scan",
+  "authentication": {
+    "method": "stored_credentials",
+    "verified": false
+  },
+  "model": "gpt-5.6-sol",
+  "reasoningEffort": "xhigh"
+}

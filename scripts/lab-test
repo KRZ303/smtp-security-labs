@@ -1,0 +1,6 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+scripts/lab-build
+exec python3 -I tests/smtp_profiles.py

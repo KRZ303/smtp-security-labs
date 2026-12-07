@@ -1,0 +1,24 @@
+{
+  "url": "https://api.osv.dev/v1/query",
+  "requested_at_utc": "2026-12-07T07:07:17+00:00",
+  "payload": {
+    "package": {
+      "name": "System.IO.Pipelines",
+      "ecosystem": "NuGet"
+    },
+    "version": "4.5.0"
+  },
+  "status": 200,
+  "sha256_uncompressed_body": "a9e9098424036d9c85641605bc5c77c2f5676f22eee28c573b445bd11fcaca73",
+  "records": [
+    {
+      "id": "GHSA-j378-6mmw-hqfr",
+      "aliases": [
+        "CVE-2018-8409"
+      ],
+      "published": "2018-10-16T19:56:38Z",
+      "modified": "2024-12-08T05:35:01.792231Z"
+    }
+  ],
+  "record_count": 1
+}

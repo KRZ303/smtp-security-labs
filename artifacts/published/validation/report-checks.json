@@ -1,0 +1,45 @@
+{
+  "checkedUtc": "2026-12-07T07:51:06.929157+00:00",
+  "report": "SECURITY-ASSESSMENT.md",
+  "sections": 27,
+  "findingIds": [
+    "SMTP-SEC-001",
+    "SMTP-SEC-002",
+    "SMTP-SEC-003",
+    "SMTP-SEC-004",
+    "SMTP-SEC-005",
+    "SMTP-SEC-006",
+    "SMTP-SEC-007",
+    "SMTP-SEC-008",
+    "SMTP-SEC-009",
+    "SMTP-SEC-010",
+    "SMTP-SEC-011",
+    "SMTP-SEC-012",
+    "SMTP-SEC-013",
+    "SMTP-SEC-014",
+    "SMTP-SEC-015"
+  ],
+  "sourceValidation": "research/independent-validation.md",
+  "independentReview": [
+    "source and protocol interpretation",
+    "package/runtime graph separation",
+    "patch and ordinary client evidence",
+    "whole-report audit",
+    "follow-up audit findings 012-015 and strict DATA reply handling",
+    "dedicated gateway identity check and production acceptance criteria"
+  ],
+  "cleanPins": {
+    "Nager.SmtpServerCore": "9b7e63fb69bc37ae340a980b02256a451b981e7a",
+    "artex": "388b1a38c17750215baae8286a6851474b25d116"
+  },
+  "followUpAudit": "artifacts/published/validation/follow-up-audit.json",
+  "labChecks": {
+    "originalProfiles": 42,
+    "supplementalGatewayIdentity": 13
+  },
+  "originalRelativeLinkOccurrences": 131,
+  "originalUniqueLocalLinkTargets": 57,
+  "originalReportSha256": "1c5a47bd61fa1284a8c4ff5e33896829b47dc23b0ead92df04a491e31821d801",
+  "originalMissingLinks": [],
+  "scope": "Historical checks of the local assessment before public packaging. Link counts and report digest describe that revision."
+}

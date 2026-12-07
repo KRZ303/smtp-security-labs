@@ -1,0 +1,49 @@
+{
+  "sdkVersion": "0.12.1",
+  "bundledPluginVersion": "0.1.95",
+  "bundledPluginAvailable": true,
+  "scanMcp": false,
+  "cancellationNote": "Scans are CLI-only because the MCP transport cannot cancel active commands.",
+  "cliVersion": "0.12.1",
+  "codexVersion": "0.172.0",
+  "codexSdkVersion": "0.172.0",
+  "model": "gpt-5.6-sol",
+  "reasoningEffort": "xhigh",
+  "nextStep": "codex-security scan . --dry-run",
+  "configuration": {
+    "settings": {
+      "auth": "auto",
+      "mode": "standard",
+      "target": "repository",
+      "knowledgeBasePaths": []
+    },
+    "sources": {
+      "auth": "default",
+      "scan.mode": "default",
+      "scan.max_time_minutes": "default",
+      "scan.cyber_access_program": "default",
+      "scan.owner_suggestions": "default",
+      "scan.scope": "default",
+      "scan.exclude_paths": "default",
+      "scan.knowledge_base": "default",
+      "scan.instructions_file": "default",
+      "scan.validation_file": "default",
+      "scan.validation.provider": "default",
+      "output.directory": "default",
+      "policy.fail_on_severity": "default",
+      "limits.max_cost_usd_per_scan": "default",
+      "codex.approval_policy": "default",
+      "codex.approvals_reviewer": "default",
+      "codex.cli_auth_credentials_store": "default",
+      "codex.model": "default",
+      "codex.model_reasoning_effort": "default",
+      "codex.model_reasoning_summary": "default",
+      "codex.show_raw_agent_reasoning": "default",
+      "codex.features.plugins": "default",
+      "codex.features.goals": "default",
+      "codex.features.multi_agent_v2.enabled": "default",
+      "codex.features.multi_agent_v2.max_concurrent_threads_per_session": "default",
+      "codex.windows.sandbox": "default"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=Nager.SmtpServerCore&keywordExactMatch=&resultsPerPage=100",
+  "requested_at_utc": "2026-12-07T07:07:19+00:00",
+  "status": 200,
+  "sha256_uncompressed_body": "22c9c4a235e10efd83c0b7f1f4195665a5fe3bcfa1b0ec87d931b17d4027965d",
+  "totalResults": 0,
+  "resultsPerPage": 0,
+  "startIndex": 0,
+  "timestamp": "2026-12-07T07:07:19.775",
+  "records": [],
+  "record_count": 0
+}

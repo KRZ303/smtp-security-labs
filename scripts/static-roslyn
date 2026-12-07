@@ -1,0 +1,19 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+out="$PWD/artifacts/static"
+mkdir -p "$out"
+copy=$(mktemp -d "$out/roslyn.XXXXXX")
+git -C repos/Nager.SmtpServerCore archive 9b7e63fb69bc37ae340a980b02256a451b981e7a | tar -xf - -C "$copy"
+project="$copy/src/Nager.SmtpServerCore/Nager.SmtpServerCore.csproj"
+export DOTNET_ROOT="$PWD/tools/dotnet" PATH="$PWD/tools/dotnet:$PATH"
+export DOTNET_CLI_HOME="$out/cli" DOTNET_GENERATE_ASPNET_CERTIFICATE=false DOTNET_CLI_TELEMETRY_OPTOUT=1
+export DOTNET_CLI_UI_LANGUAGE=en-US DOTNET_NOLOGO=1 DOTNET_PROCESSOR_COUNT=3 NUGET_PACKAGES="$PWD/artifacts/baseline/packages"
+dotnet restore "$project" --configfile "$PWD/tools/NuGet.Config" > "$out/roslyn-restore.log"
+for framework in net10.0 netstandard2.1; do
+    dotnet build "$project" -f "$framework" -c Release --no-restore --no-incremental \
+        -p:EnableNETAnalyzers=true -p:RunAnalyzers=true -p:AnalysisModeSecurity=All \
+        -p:ErrorLog="$out/$framework.sarif%2Cversion=2.1" \
+        > "$out/roslyn-$framework.log"
+    test -s "$out/$framework.sarif"
+done

@@ -1,0 +1,14 @@
+{
+  "version": "0.12.1",
+  "engines": {
+    "node": "^22.13.0 || ^24.0.0 || ^26.0.0"
+  },
+  "dist.integrity": "sha512-5afLuQqVuWoC46pqCTGVPgjbpwGcaJGo8sbBHHog7zmrhbIfkR4COh6riEjIXJPvM24WzRb2H5u3EO2+ZXJs4Q==",
+  "dist.tarball": "https://registry.npmjs.org/@openai/codex-security/-/codex-security-0.12.1.tgz",
+  "repository": {
+    "url": "git+https://github.com/openai/codex-security.git",
+    "type": "git",
+    "directory": "sdk/typescript"
+  },
+  "license": "Apache-2.0"
+}

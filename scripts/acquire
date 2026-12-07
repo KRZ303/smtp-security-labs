@@ -1,0 +1,15 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+mkdir -p repos
+acquire() {
+    local repo="$1" slug="$2" commit="$3"
+    if [[ ! -e "$repo" ]]; then
+        git clone --quiet --no-checkout "https://github.com/$slug.git" "$repo"
+        git -C "$repo" switch --detach "$commit"
+    fi
+    test "$(git -C "$repo" rev-parse HEAD)" = "$commit"
+    test -z "$(git -C "$repo" status --porcelain --untracked-files=all)"
+}
+acquire repos/Nager.SmtpServerCore nager/Nager.SmtpServerCore 9b7e63fb69bc37ae340a980b02256a451b981e7a
+acquire repos/artex failsafe-security/artex 388b1a38c17750215baae8286a6851474b25d116

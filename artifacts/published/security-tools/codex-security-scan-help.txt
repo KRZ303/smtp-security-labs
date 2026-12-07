@@ -1,0 +1,3 @@
+Excerpt from Codex Security scan help
+
+  --dry-run                Validate local scan inputs without starting a scan.

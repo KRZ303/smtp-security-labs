@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "parameters": "--include-transitive",
+  "projects": [
+    {
+      "path": "artifacts/baseline/consumer-workspace/Consumer.csproj",
+      "frameworks": [
+        {
+          "framework": "netstandard2.1",
+          "topLevelPackages": [
+            {
+              "id": "Nager.SmtpServerCore",
+              "requestedVersion": "[12.2.0]",
+              "resolvedVersion": "12.2.0"
+            }
+          ],
+          "transitivePackages": [
+            {
+              "id": "System.IO.Pipelines",
+              "resolvedVersion": "10.0.8"
+            }
+          ]
+        },
+        {
+          "framework": "net10.0",
+          "topLevelPackages": [
+            {
+              "id": "Nager.SmtpServerCore",
+              "requestedVersion": "[12.2.0]",
+              "resolvedVersion": "12.2.0"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

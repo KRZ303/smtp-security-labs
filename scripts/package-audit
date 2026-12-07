@@ -1,0 +1,20 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+out="$PWD/artifacts/baseline"
+mkdir -p "$out"
+consumer=$(mktemp -d "$out/consumer.XXXXXX")
+cat > "$consumer/Consumer.csproj" <<'XML'
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><TargetFrameworks>net10.0;netstandard2.1</TargetFrameworks></PropertyGroup>
+  <ItemGroup><PackageReference Include="Nager.SmtpServerCore" Version="[12.2.0]" /></ItemGroup>
+</Project>
+XML
+export DOTNET_ROOT="$PWD/tools/dotnet" PATH="$PWD/tools/dotnet:$PATH" DOTNET_CLI_HOME="$out/cli"
+export DOTNET_GENERATE_ASPNET_CERTIFICATE=false DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_CLI_UI_LANGUAGE=en-US DOTNET_NOLOGO=1
+export NUGET_PACKAGES="$out/packages"
+dotnet restore "$consumer/Consumer.csproj" --configfile "$PWD/tools/NuGet.Config" -p:NuGetAudit=true -p:NuGetAuditMode=all > "$out/consumer-restore.log"
+dotnet package list --project "$consumer/Consumer.csproj" --no-restore --include-transitive --format json > "$out/consumer-inventory.json"
+dotnet package list --project "$consumer/Consumer.csproj" --no-restore --vulnerable --include-transitive --format json > "$out/consumer-vulnerable.json"
+jq -e '(.projects[0].frameworks | map(.framework) | sort) == ["net10.0","netstandard2.1"]' "$out/consumer-inventory.json" >/dev/null
+jq -e '(.sources | length) > 0 and (.projects | length) == 1' "$out/consumer-vulnerable.json" >/dev/null

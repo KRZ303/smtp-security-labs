@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Nager.SmtpServerCore</id>
+    <version>12.2.0</version>
+    <authors>Cain O'Sullivan,Tino Hager</authors>
+    <requireLicenseAcceptance>true</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <licenseUrl>https://aka.ms/deprecateLicenseUrl</licenseUrl>
+    <projectUrl>https://github.com/nager/Nager.SmtpServerCore</projectUrl>
+    <description>High-performance, flexible SMTP server implementation for .NET with support for ESMTP, TLS, authentication, and custom message handling.</description>
+    <releaseNotes>A changelog is available at https://github.com/nager/Nager.SmtpServerCore/blob/main/CHANGELOG.md</releaseNotes>
+    <copyright>2015-2026</copyright>
+    <tags>smtp smtpserver mailserver</tags>
+    <repository type="git" url="https://github.com/nager/Nager.SmtpServerCore" commit="9b7e63fb69bc37ae340a980b02256a451b981e7a" />
+    <dependencies>
+      <group targetFramework="net10.0" />
+      <group targetFramework=".NETStandard2.1">
+        <dependency id="System.IO.Pipelines" version="10.0.8" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

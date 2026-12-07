@@ -1,0 +1,13 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+if [[ $# != 2 ]]; then
+    echo "Usage: scripts/lab-start <inbound|gateway|gateway-auth|submission|documents> <public-cert.pem>" >&2
+    exit 2
+fi
+
+ulimit -t 15
+ulimit -f 1024
+export DOTNET_GCHeapHardLimit=8000000
+exec "$PWD/tools/dotnet/dotnet" "$PWD/lab/bin/Release/net10.0/SmtpLab.dll" "$@"

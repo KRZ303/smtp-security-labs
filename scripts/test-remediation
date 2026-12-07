@@ -1,0 +1,30 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+project_root=$PWD
+out="$PWD/artifacts/remediation"
+mkdir -p "$out"
+copy=$(mktemp -d "$out/candidate.XXXXXX")
+git -C repos/Nager.SmtpServerCore archive 9b7e63fb69bc37ae340a980b02256a451b981e7a | tar -xf - -C "$copy"
+(cd "$copy" && patch -p1 < "$project_root/research/patches/trace-privacy.patch")
+# Reuse the baseline's loopback-only server fixture after checking the expected edits.
+prepared=$(jq -er .workdir artifacts/baseline/results.json)
+fixture=src/Nager.SmtpServerCore.Tests/SmtpServerTests.cs
+python3 - "$copy/$fixture" "$prepared/$fixture" <<'PY'
+from pathlib import Path
+import sys
+a,b=map(Path,sys.argv[1:])
+expected=a.read_bytes().replace(b"endpointBuilder.Port(9025);", b"endpointBuilder.Endpoint(new System.Net.IPEndPoint(System.Net.IPAddress.IPv6Loopback, 9025));").replace(b'RawSmtpClient("127.0.0.1"', b'RawSmtpClient("::1"')
+if b.read_bytes()!=expected:
+    raise SystemExit("Unexpected upstream test fixture contents")
+a.write_bytes(expected)
+PY
+cp tests/TracePrivacyTests.cs "$copy/src/Nager.SmtpServerCore.Tests/"
+export PATH="$PWD/tools/dotnet:$PATH" DOTNET_ROOT="$PWD/tools/dotnet" NUGET_PACKAGES="$PWD/artifacts/baseline/packages"
+export DOTNET_CLI_HOME="$out/cli" DOTNET_GENERATE_ASPNET_CERTIFICATE=false DOTNET_CLI_TELEMETRY_OPTOUT=1
+export DOTNET_CLI_UI_LANGUAGE=en-US DOTNET_NOLOGO=1 DOTNET_PROCESSOR_COUNT=3
+project="$copy/src/Nager.SmtpServerCore.Tests/Nager.SmtpServerCore.Tests.csproj"
+dotnet restore "$project" --configfile "$PWD/tools/NuGet.Config" > "$out/restore.log"
+if lsof -nP -iTCP:9025 -sTCP:LISTEN >/dev/null; then exit 1; fi
+timeout 180 dotnet test "$project" -c Release --no-restore --logger 'trx;LogFileName=patched.trx' --results-directory "$copy/results" > "$out/tests.log"
+tail -3 "$out/tests.log"

@@ -1,0 +1,31 @@
+X.509 certificate chain validation will use the fallback certificate bundle at 'tools/dotnet/sdk/10.0.404/trustedroots/codesignctl.pem'.
+X.509 certificate chain validation will use the fallback certificate bundle at 'tools/dotnet/sdk/10.0.404/trustedroots/timestampctl.pem'.
+
+Verifying Nager.SmtpServerCore.12.2.0
+Content hash: HJH+PW7VSXXN56J/2zHdO+fQaH7uTtvFakUBA3ZyeWzvel1tda5AEcyIuciQeRcKKnoYVoVePGLvL7ziOQa8uw==
+artifacts/provenance/nager.smtpservercore.12.2.0.nupkg
+Signature Hash Algorithm: SHA256
+
+Signature type: Repository
+Service index: https://api.nuget.org/v3/index.json
+Owners: nager
+Verifying the repository primary signature with certificate:
+  Subject Name: CN=NuGet.org Repository by Microsoft, O=NuGet.org Repository by Microsoft, L=Redmond, S=Washington, C=US
+  SHA1 hash: C72FE7739A9EECB8EC1E4F596DB3BB74039B1DE2
+  SHA256 hash: 1F4B311D9ACC115C8DC8018B5A49E00FCE6DA8E2855F9F014CA6F34570BC482D
+  Issued by: CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O="DigiCert, Inc.", C=US
+  Valid from: 23.02.2024 01:00:00 to 19.05.2027 01:59:59
+  CRL URL: http://crl3.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl
+  CRL URL: http://crl4.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl
+  OCSP URL: http://ocsp.digicert.com
+Timestamp: 19.06.2026 14:33:36
+Verifying repository primary signature's timestamp with timestamping service certificate:
+  Subject Name: CN=DigiCert SHA256 RSA4096 Timestamp Responder 2025 1, O="DigiCert, Inc.", C=US
+  SHA1 hash: DD6230AC860A2D306BDA38B16879523007FB417E
+  SHA256 hash: 4AA03FA22CD75C84C55C938F828E676B9CAECAB33FE36D269AA334F146110A33
+  Issued by: CN=DigiCert Trusted G4 TimeStamping RSA4096 SHA256 2025 CA1, O="DigiCert, Inc.", C=US
+  Valid from: 4.06.2025 02:00:00 to 4.09.2036 01:59:59
+  CRL URL: http://crl3.digicert.com/DigiCertTrustedG4TimeStampingRSA4096SHA2562025CA1.crl
+  OCSP URL: http://ocsp.digicert.com
+
+Successfully verified package 'Nager.SmtpServerCore.12.2.0'.

@@ -1,0 +1,1085 @@
+{
+  "url": "https://api.nuget.org/v3/vulnerabilities/index.json",
+  "requested_at_utc": "2026-12-07T07:07:17+00:00",
+  "status": 200,
+  "sha256_uncompressed_body": "4c5774939f124f338ab1a22d631bb5fcad761b56c0ad811b89e24591a39bac75",
+  "pages": [
+    {
+      "url": "https://api.nuget.org/v3-vulnerabilities/2026.12.03.23.44.28/vulnerability.base.json",
+      "requested_at_utc": "2026-12-07T07:07:17+00:00",
+      "status": 200,
+      "sha256_uncompressed_body": "32668daca7db933a1d566ebf21d4c131287f64886ffb22d75dd837620f1405eb",
+      "package_count": 667,
+      "records": {
+        "Nager.SmtpServerCore": [],
+        "SmtpServer": [],
+        "System.IO.Pipelines": [
+          {
+            "url": "https://github.com/advisories/GHSA-j378-6mmw-hqfr",
+            "severity": 2,
+            "versions": "[4.5.0, 4.5.0]"
+          }
+        ],
+        "MailKit": [
+          {
+            "url": "https://github.com/advisories/GHSA-9j88-vvj5-vhgr",
+            "severity": 1,
+            "versions": "(, 4.16.0)"
+          }
+        ],
+        "MimeKit": [
+          {
+            "url": "https://github.com/advisories/GHSA-gmc6-fwg3-75m5",
+            "severity": 2,
+            "versions": "[3.0.0, 4.7.1)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-g7hc-96xr-gvvx",
+            "severity": 1,
+            "versions": "(, 4.15.0]"
+          }
+        ],
+        "Microsoft.NETCore.App.Runtime.osx-arm64": [
+          {
+            "url": "https://github.com/advisories/GHSA-5fxj-whcv-crrc",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.2]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-5fxj-whcv-crrc",
+            "severity": 2,
+            "versions": "[7.0.0-preview.1.22076.8, 7.0.16]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-x469-cv7m-77r9",
+            "severity": 2,
+            "versions": "[7.0.0, 7.0.5]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-555c-2p6r-68mm",
+            "severity": 2,
+            "versions": "[6.0.0, 6.0.16]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-555c-2p6r-68mm",
+            "severity": 2,
+            "versions": "[7.0.0, 7.0.5]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-jx7q-xxmw-44vf",
+            "severity": 2,
+            "versions": "[7.0.0, 7.0.5]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-jx7q-xxmw-44vf",
+            "severity": 2,
+            "versions": "[6.0.0, 6.0.16]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-8f7f-vqg5-jrv9",
+            "severity": 2,
+            "versions": "[6.0.0, 6.0.13)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-447r-wph3-92pm",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.6]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-447r-wph3-92pm",
+            "severity": 2,
+            "versions": "[6.0.0, 6.0.31]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-3r34-r6w3-fqp6",
+            "severity": 1,
+            "versions": "[8.0.0, 8.0.8)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-7fcr-8qw6-92fr",
+            "severity": 1,
+            "versions": "[8.0.0, 8.0.4]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-7fcr-8qw6-92fr",
+            "severity": 1,
+            "versions": "[7.0.0, 7.0.18]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-p54p-p3qm-8vgj",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.1)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-jjcv-wr2g-4rv4",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.1)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-jjcv-wr2g-4rv4",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.12)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-gjf6-3w4p-7xfh",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.1)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-gjf6-3w4p-7xfh",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.12)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-266m-wp2v-x7mq",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.5]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-266m-wp2v-x7mq",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.16]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-gwq6-fmvp-qp68",
+            "severity": 1,
+            "versions": "[9.0.0, 9.0.9]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-gwq6-fmvp-qp68",
+            "severity": 1,
+            "versions": "[8.0.0, 8.0.20]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-73j8-2gch-69rq",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.13]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-73j8-2gch-69rq",
+            "severity": 2,
+            "versions": "[10.0.0, 10.0.3]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-vmwf-m9c5-3jvc",
+            "severity": 0,
+            "versions": "[10.0.0, 10.0.5]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-vmwf-m9c5-3jvc",
+            "severity": 0,
+            "versions": "[9.0.0, 9.0.14]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-vmwf-m9c5-3jvc",
+            "severity": 0,
+            "versions": "[8.0.0, 8.0.25]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-c6w8-7mp3-34j9",
+            "severity": 1,
+            "versions": "[6.0.0, 6.0.3)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-7q4v-2mr6-5gpx",
+            "severity": 1,
+            "versions": "[8.0.0, 8.0.27]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-7q4v-2mr6-5gpx",
+            "severity": 1,
+            "versions": "[9.0.0, 9.0.16]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-7q4v-2mr6-5gpx",
+            "severity": 1,
+            "versions": "[10.0.0, 10.0.8]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-qvw7-jm5c-6hqw",
+            "severity": 2,
+            "versions": "[10.0.0, 10.0.9]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-qvw7-jm5c-6hqw",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.17]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-qvw7-jm5c-6hqw",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.28]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-74jp-vm22-8q8x",
+            "severity": 1,
+            "versions": "[10.0.0, 10.0.9]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-74jp-vm22-8q8x",
+            "severity": 1,
+            "versions": "[9.0.0, 9.0.17]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-74jp-vm22-8q8x",
+            "severity": 1,
+            "versions": "[8.0.0, 8.0.28]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-cvvh-rhrc-wg4q",
+            "severity": 2,
+            "versions": "[10.0.0, 10.0.9]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-cvvh-rhrc-wg4q",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.17]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-cvvh-rhrc-wg4q",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.28]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-r6mh-95jw-g7qg",
+            "severity": 1,
+            "versions": "[10.0.0, 10.0.10]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-r6mh-95jw-g7qg",
+            "severity": 1,
+            "versions": "[9.0.0, 9.0.18]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-r6mh-95jw-g7qg",
+            "severity": 1,
+            "versions": "[8.0.0, 8.0.29]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-m93f-wj8c-rp8p",
+            "severity": 2,
+            "versions": "[10.0.0, 10.0.10]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-m93f-wj8c-rp8p",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.18]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-m93f-wj8c-rp8p",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.29]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-9mr8-pwpw-3j2w",
+            "severity": 1,
+            "versions": "[10.0.0, 10.0.10]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-9mr8-pwpw-3j2w",
+            "severity": 1,
+            "versions": "[9.0.0, 9.0.18]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-9mr8-pwpw-3j2w",
+            "severity": 1,
+            "versions": "[8.0.0, 8.0.29]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-2j93-m82w-73j2",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.31]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-2j93-m82w-73j2",
+            "severity": 2,
+            "versions": "[10.0.0, 10.0.12]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-2j93-m82w-73j2",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.20]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-2j93-m82w-73j2",
+            "severity": 2,
+            "versions": "[11.0.0-preview.1, 11.0.0-rc.1]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-w6wh-p4g7-mpj2",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.31]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-w6wh-p4g7-mpj2",
+            "severity": 2,
+            "versions": "[10.0.0, 10.0.12]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-w6wh-p4g7-mpj2",
+            "severity": 2,
+            "versions": "[11.0.0-preview.1, 11.0.0-rc.1]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-w6wh-p4g7-mpj2",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.20]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-fqpq-cx42-9jmm",
+            "severity": 1,
+            "versions": "[11.0.0-preview.1, 11.0.0-rc.1]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-mc4q-93x5-f6hj",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.20]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-mc4q-93x5-f6hj",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.31]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-mc4q-93x5-f6hj",
+            "severity": 2,
+            "versions": "[10.0.0, 10.0.12]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-mc4q-93x5-f6hj",
+            "severity": 2,
+            "versions": "[11.0.0-preview.1, 11.0.0-rc.1]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-87vj-4hqv-22p9",
+            "severity": 2,
+            "versions": "[10.0.0, 10.0.12]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-87vj-4hqv-22p9",
+            "severity": 2,
+            "versions": "[11.0.0-preview.1, 11.0.0-rc.1]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-87vj-4hqv-22p9",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.20]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-87vj-4hqv-22p9",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.31]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-wxxw-5cvc-53j7",
+            "severity": 1,
+            "versions": "[9.0.0, 9.0.20]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-wxxw-5cvc-53j7",
+            "severity": 1,
+            "versions": "[11.0.0-preview.1, 11.0.0-rc.1]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-wxxw-5cvc-53j7",
+            "severity": 1,
+            "versions": "[10.0.0, 10.0.12]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-wxxw-5cvc-53j7",
+            "severity": 1,
+            "versions": "[8.0.0, 8.0.31]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-3rxq-g8rj-r2cf",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.20]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-3rxq-g8rj-r2cf",
+            "severity": 2,
+            "versions": "[11.0.0-preview.1, 11.0.0-rc.1]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-3rxq-g8rj-r2cf",
+            "severity": 2,
+            "versions": "[10.0.0, 10.0.12]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-3rxq-g8rj-r2cf",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.31]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-p3jp-9v83-76w9",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.33)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-p3jp-9v83-76w9",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.22)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-p3jp-9v83-76w9",
+            "severity": 2,
+            "versions": "[10.0.0, 10.0.14)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-p3jp-9v83-76w9",
+            "severity": 2,
+            "versions": "[11.0.0-preview.1, 11.0.0-rc.3.26522.148)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-rp2p-6cmp-jxj9",
+            "severity": 2,
+            "versions": "[10.0.0, 10.0.9]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-rp2p-6cmp-jxj9",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.17]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-rp2p-6cmp-jxj9",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.28]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-w7cw-xp7h-6j5j",
+            "severity": 2,
+            "versions": "[10.0.0, 10.0.9]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-w7cw-xp7h-6j5j",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.17]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-w7cw-xp7h-6j5j",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.28]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-wp74-jgxh-gv4q",
+            "severity": 2,
+            "versions": "[10.0.0, 10.0.9]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-wp74-jgxh-gv4q",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.17]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-wp74-jgxh-gv4q",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.28]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-cpw3-h88j-9f6x",
+            "severity": 1,
+            "versions": "[11.0.0-preview.1.26104.118, 11.0.0-rc.3.26522.148]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-3g4v-f5gv-c7xf",
+            "severity": 1,
+            "versions": "[8.0.0-0, 8.0.33]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-3g4v-f5gv-c7xf",
+            "severity": 1,
+            "versions": "[9.0.0-0, 9.0.22]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-3g4v-f5gv-c7xf",
+            "severity": 1,
+            "versions": "[10.0.0-0, 10.0.14]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-3g4v-f5gv-c7xf",
+            "severity": 1,
+            "versions": "[11.0.0-preview.1.26104.118, 11.0.0-rc.3.26522.148]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-ff4h-7rhj-jrjf",
+            "severity": 1,
+            "versions": "[11.0.0-preview.1, 11.0.0-preview.7.26381.103)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-5v8v-66v8-mwm7",
+            "severity": 1,
+            "versions": "[6.0.0, 6.0.3)"
+          }
+        ],
+        "Microsoft.NETCore.App.Runtime.linux-x64": [
+          {
+            "url": "https://github.com/advisories/GHSA-3gp9-h8hw-pxpw",
+            "severity": 1,
+            "versions": "[3.1.0, 3.1.12)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-3gp9-h8hw-pxpw",
+            "severity": 1,
+            "versions": "[5.0.0, 5.0.3)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-rh58-r7jh-xhx3",
+            "severity": 2,
+            "versions": "[3.1.0, 3.1.18)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-rh58-r7jh-xhx3",
+            "severity": 2,
+            "versions": "[5.0.0, 5.0.9)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-3w5p-jhp5-c29q",
+            "severity": 2,
+            "versions": "[3.1.0, 3.1.4)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-vgwq-hfqc-58wv",
+            "severity": 1,
+            "versions": "[3.1.0, 3.1.18)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-vgwq-hfqc-58wv",
+            "severity": 1,
+            "versions": "[5.0.0, 5.0.9)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-5fxj-whcv-crrc",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.2]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-5fxj-whcv-crrc",
+            "severity": 2,
+            "versions": "[7.0.0-preview.1.22076.8, 7.0.16]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-h3hv-63q5-jgpr",
+            "severity": 1,
+            "versions": "[7.0.0, 7.0.10]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-h3hv-63q5-jgpr",
+            "severity": 1,
+            "versions": "[6.0.0, 6.0.21]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-x469-cv7m-77r9",
+            "severity": 2,
+            "versions": "[7.0.0, 7.0.5]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-555c-2p6r-68mm",
+            "severity": 2,
+            "versions": "[6.0.0, 6.0.16]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-555c-2p6r-68mm",
+            "severity": 2,
+            "versions": "[7.0.0, 7.0.5]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-jx7q-xxmw-44vf",
+            "severity": 2,
+            "versions": "[7.0.0, 7.0.5]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-jx7q-xxmw-44vf",
+            "severity": 2,
+            "versions": "[6.0.0, 6.0.16]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-8f7f-vqg5-jrv9",
+            "severity": 2,
+            "versions": "[6.0.0, 6.0.13)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-447r-wph3-92pm",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.6]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-447r-wph3-92pm",
+            "severity": 2,
+            "versions": "[6.0.0, 6.0.31]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-3r34-r6w3-fqp6",
+            "severity": 1,
+            "versions": "[8.0.0, 8.0.8)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-7fcr-8qw6-92fr",
+            "severity": 1,
+            "versions": "[8.0.0, 8.0.4]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-7fcr-8qw6-92fr",
+            "severity": 1,
+            "versions": "[7.0.0, 7.0.18]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-p54p-p3qm-8vgj",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.1)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-jjcv-wr2g-4rv4",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.1)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-jjcv-wr2g-4rv4",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.12)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-gjf6-3w4p-7xfh",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.1)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-gjf6-3w4p-7xfh",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.12)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-266m-wp2v-x7mq",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.5]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-266m-wp2v-x7mq",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.16]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-gwq6-fmvp-qp68",
+            "severity": 1,
+            "versions": "[9.0.0, 9.0.9]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-gwq6-fmvp-qp68",
+            "severity": 1,
+            "versions": "[8.0.0, 8.0.20]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-g5vf-38cp-4px9",
+            "severity": 2,
+            "versions": "[3.1.0, 3.1.6)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-crjq-wm6x-6qx7",
+            "severity": 2,
+            "versions": "[10.0.0, 10.0.3]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-73j8-2gch-69rq",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.13]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-73j8-2gch-69rq",
+            "severity": 2,
+            "versions": "[10.0.0, 10.0.3]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-vmwf-m9c5-3jvc",
+            "severity": 0,
+            "versions": "[10.0.0, 10.0.5]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-vmwf-m9c5-3jvc",
+            "severity": 0,
+            "versions": "[9.0.0, 9.0.14]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-vmwf-m9c5-3jvc",
+            "severity": 0,
+            "versions": "[8.0.0, 8.0.25]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-c6w8-7mp3-34j9",
+            "severity": 1,
+            "versions": "[3.0.0, 3.1.23)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-c6w8-7mp3-34j9",
+            "severity": 1,
+            "versions": "[5.0.0, 5.0.15)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-c6w8-7mp3-34j9",
+            "severity": 1,
+            "versions": "[6.0.0, 6.0.3)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-7q4v-2mr6-5gpx",
+            "severity": 1,
+            "versions": "[8.0.0, 8.0.27]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-7q4v-2mr6-5gpx",
+            "severity": 1,
+            "versions": "[9.0.0, 9.0.16]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-7q4v-2mr6-5gpx",
+            "severity": 1,
+            "versions": "[10.0.0, 10.0.8]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-qvw7-jm5c-6hqw",
+            "severity": 2,
+            "versions": "[10.0.0, 10.0.9]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-qvw7-jm5c-6hqw",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.17]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-qvw7-jm5c-6hqw",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.28]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-74jp-vm22-8q8x",
+            "severity": 1,
+            "versions": "[10.0.0, 10.0.9]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-74jp-vm22-8q8x",
+            "severity": 1,
+            "versions": "[9.0.0, 9.0.17]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-74jp-vm22-8q8x",
+            "severity": 1,
+            "versions": "[8.0.0, 8.0.28]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-cvvh-rhrc-wg4q",
+            "severity": 2,
+            "versions": "[10.0.0, 10.0.9]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-cvvh-rhrc-wg4q",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.17]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-cvvh-rhrc-wg4q",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.28]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-r6mh-95jw-g7qg",
+            "severity": 1,
+            "versions": "[10.0.0, 10.0.10]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-r6mh-95jw-g7qg",
+            "severity": 1,
+            "versions": "[9.0.0, 9.0.18]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-r6mh-95jw-g7qg",
+            "severity": 1,
+            "versions": "[8.0.0, 8.0.29]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-m93f-wj8c-rp8p",
+            "severity": 2,
+            "versions": "[10.0.0, 10.0.10]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-m93f-wj8c-rp8p",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.18]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-m93f-wj8c-rp8p",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.29]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-9mr8-pwpw-3j2w",
+            "severity": 1,
+            "versions": "[10.0.0, 10.0.10]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-9mr8-pwpw-3j2w",
+            "severity": 1,
+            "versions": "[9.0.0, 9.0.18]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-9mr8-pwpw-3j2w",
+            "severity": 1,
+            "versions": "[8.0.0, 8.0.29]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-2j93-m82w-73j2",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.31]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-2j93-m82w-73j2",
+            "severity": 2,
+            "versions": "[10.0.0, 10.0.12]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-2j93-m82w-73j2",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.20]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-2j93-m82w-73j2",
+            "severity": 2,
+            "versions": "[11.0.0-preview.1, 11.0.0-rc.1]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-w6wh-p4g7-mpj2",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.31]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-w6wh-p4g7-mpj2",
+            "severity": 2,
+            "versions": "[10.0.0, 10.0.12]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-w6wh-p4g7-mpj2",
+            "severity": 2,
+            "versions": "[11.0.0-preview.1, 11.0.0-rc.1]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-w6wh-p4g7-mpj2",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.20]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-fqpq-cx42-9jmm",
+            "severity": 1,
+            "versions": "[11.0.0-preview.1, 11.0.0-rc.1]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-mc4q-93x5-f6hj",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.20]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-mc4q-93x5-f6hj",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.31]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-mc4q-93x5-f6hj",
+            "severity": 2,
+            "versions": "[10.0.0, 10.0.12]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-mc4q-93x5-f6hj",
+            "severity": 2,
+            "versions": "[11.0.0-preview.1, 11.0.0-rc.1]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-87vj-4hqv-22p9",
+            "severity": 2,
+            "versions": "[10.0.0, 10.0.12]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-87vj-4hqv-22p9",
+            "severity": 2,
+            "versions": "[11.0.0-preview.1, 11.0.0-rc.1]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-87vj-4hqv-22p9",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.20]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-87vj-4hqv-22p9",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.31]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-wxxw-5cvc-53j7",
+            "severity": 1,
+            "versions": "[9.0.0, 9.0.20]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-wxxw-5cvc-53j7",
+            "severity": 1,
+            "versions": "[11.0.0-preview.1, 11.0.0-rc.1]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-wxxw-5cvc-53j7",
+            "severity": 1,
+            "versions": "[10.0.0, 10.0.12]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-wxxw-5cvc-53j7",
+            "severity": 1,
+            "versions": "[8.0.0, 8.0.31]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-3rxq-g8rj-r2cf",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.20]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-3rxq-g8rj-r2cf",
+            "severity": 2,
+            "versions": "[11.0.0-preview.1, 11.0.0-rc.1]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-3rxq-g8rj-r2cf",
+            "severity": 2,
+            "versions": "[10.0.0, 10.0.12]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-3rxq-g8rj-r2cf",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.31]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-p3jp-9v83-76w9",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.33)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-p3jp-9v83-76w9",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.22)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-p3jp-9v83-76w9",
+            "severity": 2,
+            "versions": "[10.0.0, 10.0.14)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-p3jp-9v83-76w9",
+            "severity": 2,
+            "versions": "[11.0.0-preview.1, 11.0.0-rc.3.26522.148)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-rp2p-6cmp-jxj9",
+            "severity": 2,
+            "versions": "[10.0.0, 10.0.9]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-rp2p-6cmp-jxj9",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.17]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-rp2p-6cmp-jxj9",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.28]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-w7cw-xp7h-6j5j",
+            "severity": 2,
+            "versions": "[10.0.0, 10.0.9]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-w7cw-xp7h-6j5j",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.17]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-w7cw-xp7h-6j5j",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.28]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-wp74-jgxh-gv4q",
+            "severity": 2,
+            "versions": "[10.0.0, 10.0.9]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-wp74-jgxh-gv4q",
+            "severity": 2,
+            "versions": "[9.0.0, 9.0.17]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-wp74-jgxh-gv4q",
+            "severity": 2,
+            "versions": "[8.0.0, 8.0.28]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-cpw3-h88j-9f6x",
+            "severity": 1,
+            "versions": "[11.0.0-preview.1.26104.118, 11.0.0-rc.3.26522.148]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-3g4v-f5gv-c7xf",
+            "severity": 1,
+            "versions": "[8.0.0-0, 8.0.33]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-3g4v-f5gv-c7xf",
+            "severity": 1,
+            "versions": "[9.0.0-0, 9.0.22]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-3g4v-f5gv-c7xf",
+            "severity": 1,
+            "versions": "[10.0.0-0, 10.0.14]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-3g4v-f5gv-c7xf",
+            "severity": 1,
+            "versions": "[11.0.0-preview.1.26104.118, 11.0.0-rc.3.26522.148]"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-ff4h-7rhj-jrjf",
+            "severity": 1,
+            "versions": "[11.0.0-preview.1, 11.0.0-preview.7.26381.103)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-ff4h-7rhj-jrjf",
+            "severity": 1,
+            "versions": "(11.0.0-preview.7.26381.103, 11.0.0)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-5v8v-66v8-mwm7",
+            "severity": 1,
+            "versions": "[3.0.0, 3.1.23)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-5v8v-66v8-mwm7",
+            "severity": 1,
+            "versions": "[5.0.0, 5.0.15)"
+          },
+          {
+            "url": "https://github.com/advisories/GHSA-5v8v-66v8-mwm7",
+            "severity": 1,
+            "versions": "[6.0.0, 6.0.3)"
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://api.nuget.org/v3-vulnerabilities/2026.12.03.23.44.28/2026.12.06.23.44.47/vulnerability.update.json",
+      "requested_at_utc": "2026-12-07T07:07:17+00:00",
+      "status": 200,
+      "sha256_uncompressed_body": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "package_count": 0,
+      "records": {
+        "Nager.SmtpServerCore": [],
+        "SmtpServer": [],
+        "System.IO.Pipelines": [],
+        "MailKit": [],
+        "MimeKit": [],
+        "Microsoft.NETCore.App.Runtime.osx-arm64": [],
+        "Microsoft.NETCore.App.Runtime.linux-x64": []
+      }
+    }
+  ]
+}

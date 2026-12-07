@@ -1,0 +1,17 @@
+{
+  "name": "main",
+  "commit": {
+    "sha": "f62c2ab686a8b0caf4fa0913502ae12ac37fba08",
+    "html_url": "https://github.com/nager/Nager.SmtpServerCore/commit/f62c2ab686a8b0caf4fa0913502ae12ac37fba08"
+  },
+  "protected": false,
+  "protection": {
+    "enabled": false,
+    "required_status_checks": {
+      "enforcement_level": "off",
+      "contexts": [],
+      "checks": []
+    }
+  },
+  "protection_url": "https://api.github.com/repos/nager/Nager.SmtpServerCore/branches/main/protection"
+}

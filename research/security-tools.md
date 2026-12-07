@@ -1,0 +1,48 @@
+# Supplementary security tooling evidence
+
+Assessment date is 2026-12-07. The [environment record](../artifacts/published/security-tools/environment-and-pins.txt) identifies the host tools and both source revisions.
+
+## Codex Security CLI
+
+Installed the official `@openai/codex-security` **0.12.1** package under `tools/codex-security/`. The public package declares Apache-2.0 and requires Node 22.13 or later in the 22 series, Node 24, or Node 26. The quickstart also requires Python 3.10 or later. Native Node 26.14.0, npm 11.21.3, and Python 3.15.2 were present. The CLI reports a bundled plugin at **0.1.95** and Codex CLI and SDK at **0.172.0**. [Official repository](https://github.com/openai/codex-security), [quickstart](https://learn.chatgpt.com/docs/security/cli), [registry metadata](../artifacts/published/security-tools/npm/official-package.json), [CLI info](../artifacts/published/security-tools/codex-security-info.json).
+
+The downloaded archive matched registry integrity `sha512-5afLuQqVuWoC46pqCTGVPgjbpwGcaJGo8sbBHHog7zmrhbIfkR4COh6riEjIXJPvM24WzRb2H5u3EO2+ZXJs4Q==`. The lock contains 130 archive URLs, all on the public npm registry. The checked script uses that lock and disables lifecycle scripts. The first install attempt reused the same path for npm's user and global configuration and failed on duplicate loading. The retry used separate paths. [npm lock](../scripts/tool-inventory-npm/package-lock.json), [install attempts](../artifacts/published/security-tools/npm-setup-attempts.log), [lock-based install log](../artifacts/published/security-tools/npm-install.log).
+
+Official documentation specifies that `scan --dry-run` validates local inputs without loading credentials, starting Codex, or probing Python. Both preflights used an empty inherited environment apart from explicitly set variables. A macOS sandbox denied network activity and reads of the account's `.codex` directory. The script verified the exact detached source commit and a clean checkout before invoking the CLI. [CLI reference](https://learn.chatgpt.com/docs/security/cli/reference#set-output-and-policy-options), [local scan help](../artifacts/published/security-tools/codex-security-scan-help.txt), [preflight script](../scripts/tool-inventory.sh).
+
+| Mode | Result | Scope and resolved parameters |
+|---|---|---|
+| Standard | Preflight passed. Scan deferred. | Whole pinned repository, dedicated knowledge base, explicit artifact path. |
+| Deep | Preflight passed. Scan deferred. | 4 workers, 3 subagents per worker, 12 maximum discovery runs, stop after 4 without new results, 60 minutes for discovery. The default stop after 3 consecutive errors also resolved. |
+
+Both use the [local security knowledge base](codex-security-knowledge.md). The CLI reported `stored_credentials` with `verified: false`. It resolved the package defaults `gpt-5.6-sol` and `xhigh` without executing a model. The preflights created no scan directories, manifests, findings, or runtime coverage. The 60-minute limit is an assessment choice for deep discovery. [Standard JSON](../artifacts/published/codex-security/standard/dry-run.json), [deep JSON](../artifacts/published/codex-security/deep/dry-run.json).
+
+The public quickstart documents ChatGPT sign-in and the Daybreak Blue selection for eligible workspaces. The installed help lists the `daybreak_blue` program. The CLI reference gives `xhigh` as its default effort and states that combination support depends on provider, model, and credentials. Daybreak workspace entitlement, credential access, and model availability were unverified. No key, login, scanner program switch, or remote scan was used. The assessment covered standard and deep preflights. Discovery scans remain open. [Quickstart](https://learn.chatgpt.com/docs/security/cli#run-your-first-scan), [CLI reference](https://learn.chatgpt.com/docs/security/cli/reference#configure-the-runtime).
+
+## FailSafe ARTEX
+
+**Disposition: source review only. Runtime execution omitted.** The checkout is clean and detached at `388b1a38c17750215baae8286a6851474b25d116` dated 2026-12-01. The commit is unsigned in local Git. The fork attributes its source base to the surviving `RuoJi6/ARTEX` copy after the original repository was withdrawn. The public upstream `v0.3.32` tag object `cc8c3715a7bf18b2fbdd93e2497aa0e73897905c` peeled to the fork's documented import base, `6bbeac588d04e4640ca1655b81666e3c411ac0d6`. The fork's import commit is `ec0cdd81a15d221ef447c2ccc8bfea391b4e0880`. The fork's translation, runtime hardening, and audit claims come from its own records. This review checked selected files and provenance, with no full source equivalence claim. [Environment and pins](../artifacts/published/security-tools/environment-and-pins.txt), [fork provenance](https://github.com/failsafe-security/artex/blob/388b1a38c17750215baae8286a6851474b25d116/UPSTREAM.md), [import commit](https://github.com/failsafe-security/artex/commit/ec0cdd81a15d221ef447c2ccc8bfea391b4e0880).
+
+Public disclosure reported that upstream-related `tomicdd/artex` and `congdonglinux/artex` prebuilt images contained a login backdoor absent from the published source. The Cloud Security Alliance distinguishes reported image evidence from the source tree. The assessment reviewed ARTEX source. The exact backdoor symbol was absent from tracked Go source in the pinned fork. A source text search provides narrow evidence about the reviewed checkout. [Cloud Security Alliance incident analysis](https://labs.cloudsecurityalliance.org/research/csa-research-note-trojanized-offensive-ai-tooling-20261106-c/), [FBI FLASH, 13 November 2026](https://www.ic3.gov/CSA/2026/261113.pdf).
+
+| Area | Source review observation |
+|---|---|
+| Build inputs | `Dockerfile.safe` pins Go, Node, and Python images by digest. Compose pins PostgreSQL by digest. The Docker build verifies Go modules and uses npm locks for the web app and API reconnaissance dependencies. Runtime apt packages and transitive dependencies of globally installed Playwright packages remain external build inputs. The separate `build.sh` invokes plain `npm ci`. |
+| Startup and updates | `start.sh` starts a local executable and supervises restarts. `selfupdate/github.go` disables the online updater at compile time. No build, binary review, or startup was performed. |
+| Privilege and containment | The default image runs as root and configures Chromium without its browser sandbox. Compose uses `no-new-privileges`, exposes the console on loopback, keeps the proxy unpublished, and sets process and memory caps. The supplied configuration has no demonstrated destination-specific egress policy or CPU cap. |
+| Agents and scope | The vendor describes shell commands, custom Python and Model Context Protocol (MCP) tools, and arbitrary network traffic. The source also exposes HTTP replay, a traffic proxy, browser features, and opt-in HTTP callbacks. Application scope rules alone do not establish process-level isolation. |
+| Providers and secrets | The fork supports API-key provider configuration for OpenAI, OpenAI Responses, Anthropic, and Gemini. It can store provider credentials and retains project data in persistent volumes. No authorization or compatibility with existing ChatGPT or Daybreak credentials was verified. |
+| Telemetry and egress | The build disables Next.js telemetry and online self-update. Model traffic, tools, and configured integrations still have network paths. Complete runtime egress behavior was unverified. |
+| License | The pinned source carries GNU Affero General Public License version 3. Review its distribution terms and source offer conditions before offering a modified covered version over a network. |
+
+Sources for the table are [container build](https://github.com/failsafe-security/artex/blob/388b1a38c17750215baae8286a6851474b25d116/Dockerfile.safe), [Compose](https://github.com/failsafe-security/artex/blob/388b1a38c17750215baae8286a6851474b25d116/docker-compose.safe.yml), [native build](https://github.com/failsafe-security/artex/blob/388b1a38c17750215baae8286a6851474b25d116/build.sh), [online update gate](https://github.com/failsafe-security/artex/blob/388b1a38c17750215baae8286a6851474b25d116/selfupdate/github.go), [provider source](https://github.com/failsafe-security/artex/blob/388b1a38c17750215baae8286a6851474b25d116/agent/provider.go), [security guidance](https://github.com/failsafe-security/artex/blob/388b1a38c17750215baae8286a6851474b25d116/SECURITY.md), and [license](https://github.com/failsafe-security/artex/blob/388b1a38c17750215baae8286a6851474b25d116/LICENSE).
+
+The source review found no dedicated SMTP parser, TLS submission test profile, or verified SMTP-only execution mode. The supplied Compose configuration leaves egress isolation unresolved. OrbStack's Docker endpoint was also unavailable at execution time. ARTEX supplied no dynamic coverage or incremental findings for Nager.SmtpServerCore. [Environment evidence](../artifacts/published/security-tools/environment-and-pins.txt), [fork capabilities](https://github.com/failsafe-security/artex/blob/388b1a38c17750215baae8286a6851474b25d116/README.md).
+
+## SharpFuzz
+
+Reviewed prerequisites and backend options. Coverage-guided target fuzzing is deferred. See the [fuzzing checkpoint](../fuzzing/README.md) for package versions, backend suitability, and the outstanding evidence.
+
+## Reproduction
+
+Run `scripts/tool-inventory.sh` from the project checkout on the assessment Mac. Install a supported Node version first if Node is unavailable. The script checks the target commit, restores the pinned CLI, and runs two local preflights. It requires `npm`, Git, `jq`, and macOS `sandbox-exec`.

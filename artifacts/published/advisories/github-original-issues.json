@@ -1,0 +1,66 @@
+{
+  "url": "https://api.github.com/search/issues?q=repo%3Acosullivan%2FSmtpServer+in%3Atitle+security+OR+vulnerability+OR+STARTTLS+OR+limit&per_page=100&sort=created",
+  "requested_at_utc": "2026-12-07T07:07:18+00:00",
+  "status": 200,
+  "sha256_uncompressed_body": "cd69fbdd6a610a1387fb1367376877f03d241fcb6e9181af3fd8aade84beb7a7",
+  "total_count": 6,
+  "incomplete_results": false,
+  "records": [
+    {
+      "number": 273,
+      "title": "Vulnerability Report: Repeated PROXY Command Causes Session Fault",
+      "state": "open",
+      "created_at": "2026-06-01T02:47:34Z",
+      "closed_at": null,
+      "html_url": "https://github.com/cosullivan/SmtpServer/issues/273"
+    },
+    {
+      "number": 272,
+      "title": "Vulnerability Report: AUTH Invalid Base64 Causes Session Fault",
+      "state": "open",
+      "created_at": "2026-06-01T02:40:49Z",
+      "closed_at": null,
+      "html_url": "https://github.com/cosullivan/SmtpServer/issues/272"
+    },
+    {
+      "number": 235,
+      "title": "Add SessionId to SessionContext, fix missing timeout for starttls",
+      "state": "closed",
+      "created_at": "2024-09-20T19:40:52Z",
+      "closed_at": "2024-09-23T12:20:32Z",
+      "html_url": "https://github.com/cosullivan/SmtpServer/pull/235",
+      "pull_request": {
+        "url": "https://api.github.com/repos/cosullivan/SmtpServer/pulls/235",
+        "html_url": "https://github.com/cosullivan/SmtpServer/pull/235",
+        "diff_url": "https://github.com/cosullivan/SmtpServer/pull/235.diff",
+        "patch_url": "https://github.com/cosullivan/SmtpServer/pull/235.patch",
+        "merged_at": "2024-09-23T12:20:32Z"
+      }
+    },
+    {
+      "number": 234,
+      "title": "StartTls or SecureEnpoint do not have a timeout",
+      "state": "closed",
+      "created_at": "2024-09-19T19:02:38Z",
+      "closed_at": "2024-10-04T07:19:32Z",
+      "html_url": "https://github.com/cosullivan/SmtpServer/issues/234"
+    },
+    {
+      "number": 138,
+      "title": "Server hangs when using STARTTLS",
+      "state": "closed",
+      "created_at": "2020-08-26T21:20:00Z",
+      "closed_at": "2020-08-27T06:17:08Z",
+      "html_url": "https://github.com/cosullivan/SmtpServer/issues/138"
+    },
+    {
+      "number": 124,
+      "title": "StartTLS connection without auth",
+      "state": "closed",
+      "created_at": "2020-02-27T16:47:20Z",
+      "closed_at": "2020-04-08T12:28:47Z",
+      "html_url": "https://github.com/cosullivan/SmtpServer/issues/124"
+    }
+  ],
+  "record_count": 6
+}

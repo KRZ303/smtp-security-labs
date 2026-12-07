@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/advisories?ecosystem=nuget&type=unreviewed&affects=Nager.SmtpServerCore%2CSmtpServer%2CSystem.IO.Pipelines%2CMailKit%2CMimeKit%2CMicrosoft.NETCore.App.Runtime.osx-arm64%2CMicrosoft.NETCore.App.Runtime.linux-x64&per_page=100",
+  "requested_at_utc": "2026-12-07T07:07:17+00:00",
+  "status": 200,
+  "sha256_uncompressed_body": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "records": [],
+  "record_count": 0
+}

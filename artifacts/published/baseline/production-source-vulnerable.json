@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "parameters": "--vulnerable --include-transitive",
+  "sources": [
+    "https://api.nuget.org/v3/index.json"
+  ],
+  "projects": [
+    {
+      "path": "artifacts/baseline/run-workspace/src/Nager.SmtpServerCore/Nager.SmtpServerCore.csproj",
+      "frameworks": [
+        {
+          "framework": "netstandard2.1",
+          "topLevelPackages": []
+        },
+        {
+          "framework": "net10.0",
+          "topLevelPackages": []
+        }
+      ]
+    }
+  ]
+}

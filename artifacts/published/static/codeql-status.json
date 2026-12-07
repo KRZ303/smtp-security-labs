@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-07",
+  "selectedBundle": "2.27.6",
+  "requestedLanguage": "csharp",
+  "requestedSuite": "security-extended",
+  "databaseCreated": false,
+  "suiteExecuted": false,
+  "sarifAvailable": false,
+  "checkpoint": "The delegated review was interrupted by a cyber access control during tool acquisition. No CodeQL query result is available. SDK Roslyn results are independent.",
+  "acquisitionStatus": "Stopped outstanding task-owned download after timeout and retry",
+  "expectedBytes": 879159943,
+  "partialBytesAtCheckpoint": 149581824,
+  "checkpointUtc": "2026-12-07T07:16:01.652188+00:00"
+}

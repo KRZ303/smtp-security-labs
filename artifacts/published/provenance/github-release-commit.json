@@ -1,0 +1,16 @@
+{
+  "sha": "9b7e63fb69bc37ae340a980b02256a451b981e7a",
+  "html_url": "https://github.com/nager/Nager.SmtpServerCore/commit/9b7e63fb69bc37ae340a980b02256a451b981e7a",
+  "stats": {
+    "total": 31,
+    "additions": 29,
+    "deletions": 2
+  },
+  "commit": {
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "verified_at": null
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "source": "Published assessment component audit",
+  "completedUtc": "2026-12-07T07:33:55Z",
+  "scope": "Recorded component observations and source comparison for the audited assembly. These checks are separate from the loopback SMTP suite.",
+  "nugetPackage": "Nager.SmtpServerCore",
+  "version": "12.2.0",
+  "framework": "net10.0",
+  "sourceCommit": "9b7e63fb69bc37ae340a980b02256a451b981e7a",
+  "assemblySha256": "1edf7a3fcb02aa94895e9fb7ee09be1b9e93041dae82e9dd9c83b001fcadf079",
+  "observations": [
+    {
+      "id": "SMTP-SEC-012",
+      "observed": "The parser accepted a quoted mailbox and produced a control character in its local part.",
+      "boundary": "Parser result. Consumer routing, tenant policy and log effects were not measured."
+    },
+    {
+      "id": "SMTP-SEC-013",
+      "observed": "The delimiter finder missed the end-of-message marker in a segmented test buffer.",
+      "boundary": "Constructed buffer sequence. TCP listener reachability and message delivery effects were not measured."
+    },
+    {
+      "id": "SMTP-SEC-014",
+      "observed": "The line reader skipped a complete buffered line after pipe completion.",
+      "boundary": "In-memory pipe. TCP half-close behavior and loss of accepted mail were not measured."
+    },
+    {
+      "id": "SMTP-SEC-015",
+      "observed": "A duplicate MAIL parameter raised ArgumentException in the parser.",
+      "boundary": "Parser call. The session manager's exception containment and cleanup were checked in source."
+    }
+  ]
+}

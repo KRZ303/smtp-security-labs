@@ -1,0 +1,61 @@
+{
+  "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=SmtpServer&keywordExactMatch=&resultsPerPage=100",
+  "requested_at_utc": "2026-12-07T07:07:19+00:00",
+  "status": 200,
+  "sha256_uncompressed_body": "cbcbde364941fb6cee9746a5f65e8bfa26fbcc072bc61e509edef52c8f9710f8",
+  "totalResults": 8,
+  "resultsPerPage": 8,
+  "startIndex": 0,
+  "timestamp": "2026-12-07T07:07:20.142",
+  "records": [
+    {
+      "id": "CVE-2019-8318",
+      "published": "2019-02-13T03:29:00.490",
+      "lastModified": "2026-06-17T02:41:50.247",
+      "vulnStatus": "Modified"
+    },
+    {
+      "id": "CVE-2022-26990",
+      "published": "2022-03-15T22:15:14.773",
+      "lastModified": "2026-06-17T04:36:16.287",
+      "vulnStatus": "Modified"
+    },
+    {
+      "id": "CVE-2023-2383",
+      "published": "2023-04-28T18:15:26.457",
+      "lastModified": "2026-06-17T05:52:26.130",
+      "vulnStatus": "Modified"
+    },
+    {
+      "id": "CVE-2023-2386",
+      "published": "2023-04-28T19:15:16.863",
+      "lastModified": "2026-06-17T05:52:26.580",
+      "vulnStatus": "Modified"
+    },
+    {
+      "id": "CVE-2023-2388",
+      "published": "2023-04-28T20:15:14.020",
+      "lastModified": "2026-06-17T05:52:26.870",
+      "vulnStatus": "Modified"
+    },
+    {
+      "id": "CVE-2023-2389",
+      "published": "2023-04-28T20:15:14.090",
+      "lastModified": "2026-06-17T05:52:27.010",
+      "vulnStatus": "Modified"
+    },
+    {
+      "id": "CVE-2023-44427",
+      "published": "2024-05-03T03:15:57.293",
+      "lastModified": "2026-06-17T06:27:37.913",
+      "vulnStatus": "Analyzed"
+    },
+    {
+      "id": "CVE-2019-25383",
+      "published": "2026-02-16T18:19:42.640",
+      "lastModified": "2026-06-17T02:32:13.430",
+      "vulnStatus": "Analyzed"
+    }
+  ],
+  "record_count": 8
+}

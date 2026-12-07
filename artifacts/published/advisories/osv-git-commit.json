@@ -1,0 +1,11 @@
+{
+  "url": "https://api.osv.dev/v1/query",
+  "requested_at_utc": "2026-12-07T07:07:17+00:00",
+  "payload": {
+    "commit": "9b7e63fb69bc37ae340a980b02256a451b981e7a"
+  },
+  "status": 200,
+  "sha256_uncompressed_body": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "records": [],
+  "record_count": 0
+}

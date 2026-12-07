@@ -1,0 +1,19 @@
+{
+  "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=System.IO.Pipelines&keywordExactMatch=&resultsPerPage=100",
+  "requested_at_utc": "2026-12-07T07:07:19+00:00",
+  "status": 200,
+  "sha256_uncompressed_body": "4536ff8fcf8bc294ba282678c6fab2f085df1ca33f954252fd4c4f33f3c3b0e4",
+  "totalResults": 1,
+  "resultsPerPage": 1,
+  "startIndex": 0,
+  "timestamp": "2026-12-07T07:07:20.465",
+  "records": [
+    {
+      "id": "CVE-2018-8409",
+      "published": "2018-09-13T00:29:02.037",
+      "lastModified": "2026-06-17T02:04:48.210",
+      "vulnStatus": "Modified"
+    }
+  ],
+  "record_count": 1
+}

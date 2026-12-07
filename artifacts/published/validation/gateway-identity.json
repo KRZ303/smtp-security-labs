@@ -1,0 +1,55 @@
+{
+  "startedUtc": "2026-12-07T07:50:37.478481+00:00",
+  "checks": [
+    "gateway-auth requires implicit TLS and SMTP AUTH on IPv6 loopback",
+    "client verified the server certificate and the loopback address",
+    "the TLS endpoint advertised AUTH",
+    "anonymous MAIL was refused with 530",
+    "unknown gateway identity was refused with 535",
+    "wrong gateway credential was refused with 535",
+    "the dedicated gateway identity authenticated",
+    "the authenticated gateway could start a transaction",
+    "an unrelated recipient was refused",
+    "the intended recipient was accepted",
+    "the server acknowledged the synthetic message",
+    "the store observed only the authenticated message with the fixture digest",
+    "shutdown returned zero active and faulted sessions"
+  ],
+  "exit": 0,
+  "events": [
+    {
+      "eventName": "ready",
+      "profile": "gateway-auth",
+      "address": "::1",
+      "port": 58256,
+      "maxBytes": 16384,
+      "maxSessions": 4,
+      "commandSeconds": 2,
+      "sessionSeconds": 12,
+      "implicitTls": true,
+      "requireAuthentication": true,
+      "libraryVersion": "12.2.0.0"
+    },
+    {
+      "eventName": "message",
+      "bytes": 106,
+      "sha256": "094d533599bb848dfbd82b25ee08a2067c371eb69055731c04ab056ff6a2d653",
+      "recipientCount": 1,
+      "secure": true,
+      "authenticated": true
+    },
+    {
+      "eventName": "stopped",
+      "started": 3,
+      "active": 0,
+      "peak": 1,
+      "completed": 3,
+      "cancelled": 0,
+      "faults": 0,
+      "cpuMs": 294.863,
+      "rssBytes": 72318976
+    }
+  ],
+  "passed": true,
+  "finishedUtc": "2026-12-07T07:50:37.961058+00:00"
+}

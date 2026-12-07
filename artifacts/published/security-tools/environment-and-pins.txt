@@ -1,0 +1,28 @@
+2026-12-07T07:07:25Z
+Nager target checkout
+9b7e63fb69bc37ae340a980b02256a451b981e7a
+## HEAD (no branch)
+
+FailSafe ARTEX checkout
+388b1a38c17750215baae8286a6851474b25d116 2026-12-01T17:14:28+08:00 N docs: revamp OSS README, add llms.txt, and standardize contributor templates (#26)
+## HEAD (no branch)
+https://github.com/failsafe-security/artex
+
+Public ARTEX tag and peeled commit
+cc8c3715a7bf18b2fbdd93e2497aa0e73897905c	refs/tags/v0.3.32
+6bbeac588d04e4640ca1655b81666e3c411ac0d6	refs/tags/v0.3.32^{}
+
+Host toolchain
+v26.14.0
+11.21.3
+Python 3.15.2
+Apple clang version 21.0.0 (clang-2100.4.1.1)
+Target: arm64-apple-darwin27.2.0
+Thread model: posix
+InstalledDir: /Library/Developer/CommandLineTools/usr/bin
+Docker version 29.8.2, build 7fc2dff
+orbstack
+
+failed to connect to the docker API at unix:///home/assessment/.orbstack/run/docker.sock; check if the path is correct and if the daemon is running: dial unix /home/assessment/.orbstack/run/docker.sock: connect: no such file or directory
+
+afl-fuzz was absent from PATH

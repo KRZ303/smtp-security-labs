@@ -1,0 +1,45 @@
+sdk.tar.gz: OK
+.NET SDK:
+ Version:           10.0.404
+ Commit:            2ab2854867
+ Workload version:  10.0.400-manifests.ad9f6d83
+ MSBuild version:   18.9.15+2ab285486
+
+Środowisko uruchomieniowe:
+ OS Name:     Mac OS X
+ OS Version:  27.2
+ OS Platform: Darwin
+ RID:         osx-arm64
+ Base Path:   tools/dotnet/sdk/10.0.404/
+
+Zainstalowane obciążenia platformy .NET:
+Brak zainstalowanych obciążeń do wyświetlenia.
+Skonfigurowano używanie workload sets podczas instalowania nowych manifestów.
+Nie zainstalowano żadnych zestawów obciążeń. Uruchom „dotnet workload restore”, aby zainstalować zestaw obciążeń.
+
+Host:
+  Version:      10.0.15
+  Architecture: arm64
+  Commit:       8e0f8ed231
+
+.NET SDKs installed:
+  10.0.404 [tools/dotnet/sdk]
+
+.NET runtimes installed:
+  Microsoft.AspNetCore.App 10.0.15 [tools/dotnet/shared/Microsoft.AspNetCore.App]
+  Microsoft.NETCore.App 10.0.15 [tools/dotnet/shared/Microsoft.NETCore.App]
+
+Other architectures found:
+  None
+
+Environment variables:
+  Not set
+
+global.json file:
+  Not found
+
+Learn more:
+  https://aka.ms/dotnet/info
+
+Download .NET:
+  https://aka.ms/dotnet/download

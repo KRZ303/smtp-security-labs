@@ -1,0 +1,26 @@
+86164ee0669d2c98595008fa7e406c336069c89d 2026-07-21 Cleanup code
+cde606aa26f61744dce1437dc396abc1959537c6 2026-07-21 Add StreamPipeReaderOptions
+41b7d3a508a6c623065b829b191bd58bdb1bc116 2026-10-16 Fix readme
+fa3dfa8d815d49a53445eb605d96690607061f6a 2026-10-16 Bump nuget packages
+ae64f8c8cc5a63c4ce24eb82aea81a39d918d2eb 2026-10-16 Fix typos in comments and response messages
+3b3a288b69a0376790d6faa30182eda7b763387c 2026-10-16 Update Nager.SmtpServerCore.Tests.csproj
+98b1e8dbab2f6d01326af49920bc89ea1654f576 2026-10-16 Update Nager.SmtpServerCore.Tests.csproj
+1ccdf16772043a8a48a774dbe538a120338e260e 2026-10-16 Update Nager.SmtpServerCore.Tests.csproj
+cfb2d8df89e1711669e2cfafbbf6bf553243f808 2026-10-16 Create global.json
+81d45944149da94dc475b75c5ac5d4c10efd867e 2026-10-16 Fix off-by-one in RCPT recipient limit check
+70c8fcec70bca66b263b29d86c29737fc86bb910 2026-10-16 Code cleanup
+9a334e527feecbe3f818cb47679bb7ecd2295934 2026-10-19 Optimize SmtpResponseException handling
+1ade25bdc63855f1375ac962e554ba40ef0f001e 2026-10-19 Merge pull request #1 from nager/fix/optimize-smtp-response-exception-
+8677655f16abe2f3efeeb2e946d75224b9fb2f29 2026-10-19 Optimize code formatting
+285392ded5478ed07fc91161423080cf729237da 2026-10-19 wip
+5df5606d39321300ab95ba6f577763d4a0bd76de 2026-10-19 Optimize code formatting- #2
+3cc5ad48fa352e35ce3f2798bbe782b13ce0825a 2026-10-19 Cleanup waiting sessions
+c2392b4f80f2d217e3fdf94583dad34f8d19727b 2026-10-19 Update .gitattributes
+865637c12eacfa3c906c4a50e895f0e17b66cf82 2026-10-19 Cleanup waiting sessions
+365753e0af3ab587347ec4bd735dd7a372dce0b4 2026-10-19 Limit the length of command lines
+421263e8ca64033894696a89d5f0a0f96031bf59 2026-10-19 Merge pull request #4 from nager/feature/check-smtp-line-length
+5f3df070d99e3d9406347f7befa1d102c07042fb 2026-10-19 Optimize UnitTest
+fa3ab45e5916090538f319d32e1b5655d4036a11 2026-10-27 Bump NuGet Packages
+831b02ced8c1be849f62436106c8d972dd60e58c 2026-10-27 Add tests for SMTP session and state machine
+34480ca217623fb632d7a020137a189b37f0ae7c 2026-10-27 Code cleanup
+f62c2ab686a8b0caf4fa0913502ae12ac37fba08 2026-10-27 Enforce a strict 25 MB default max message size

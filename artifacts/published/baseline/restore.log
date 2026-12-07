@@ -1,0 +1,12 @@
+  Determining projects to restore...
+artifacts/baseline/run-workspace/examples/SampleApp/SampleApp.csproj : warning NU1902: Package 'System.Security.Cryptography.Pkcs' 10.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-2fmv-rv2c-59x7 [artifacts/baseline/run-workspace/src/Nager.SmtpServerCore.slnx]
+artifacts/baseline/run-workspace/src/Nager.SmtpServerCore.Benchmarks/Nager.SmtpServerCore.Benchmarks.csproj : warning NU1902: Package 'System.Security.Cryptography.Pkcs' 10.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-2fmv-rv2c-59x7 [artifacts/baseline/run-workspace/src/Nager.SmtpServerCore.slnx]
+artifacts/baseline/run-workspace/src/Nager.SmtpServerCore.Benchmarks/Nager.SmtpServerCore.Benchmarks.csproj : warning NU1903: Package 'System.Security.Cryptography.Pkcs' 10.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-846f-f764-76mx [artifacts/baseline/run-workspace/src/Nager.SmtpServerCore.slnx]
+artifacts/baseline/run-workspace/examples/SampleApp/SampleApp.csproj : warning NU1903: Package 'System.Security.Cryptography.Pkcs' 10.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-846f-f764-76mx [artifacts/baseline/run-workspace/src/Nager.SmtpServerCore.slnx]
+  Restored artifacts/baseline/run-workspace/src/Nager.SmtpServerCore/Nager.SmtpServerCore.csproj (in 129 ms).
+artifacts/baseline/run-workspace/src/Nager.SmtpServerCore.Tests/Nager.SmtpServerCore.Tests.csproj : warning NU1902: Package 'System.Security.Cryptography.Pkcs' 10.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-2fmv-rv2c-59x7 [artifacts/baseline/run-workspace/src/Nager.SmtpServerCore.slnx]
+artifacts/baseline/run-workspace/src/Nager.SmtpServerCore.Tests/Nager.SmtpServerCore.Tests.csproj : warning NU1903: Package 'System.Security.Cryptography.Pkcs' 10.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-846f-f764-76mx [artifacts/baseline/run-workspace/src/Nager.SmtpServerCore.slnx]
+  Restored artifacts/baseline/run-workspace/examples/SampleApp/SampleApp.csproj (in 129 ms).
+  Restored artifacts/baseline/run-workspace/src/Nager.SmtpServerCore.Benchmarks/Nager.SmtpServerCore.Benchmarks.csproj (in 143 ms).
+  Restored artifacts/baseline/run-workspace/src/Nager.SmtpServerCore.Tests/Nager.SmtpServerCore.Tests.csproj (in 50 ms).
+  Restored artifacts/baseline/run-workspace/examples/WorkerService/WorkerService.csproj (in 39 ms).

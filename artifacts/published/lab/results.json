@@ -1,0 +1,77 @@
+{
+  "startedUtc": "2026-12-07T07:11:41.926244+00:00",
+  "profiles": {
+    "inbound": {
+      "checks": [
+        "listener bound to IPv6 loopback",
+        "plaintext greeting offers STARTTLS and omits AUTH",
+        "encrypted session validates certificate and address",
+        "AUTH advertisement matches profile",
+        "oversized SIZE declarations were refused before DATA",
+        "RSET allowed a fresh transaction on the same connection",
+        "two sessions completed allowed deliveries after rejecting an unrelated recipient",
+        "store observed correct per-session TLS, identity and recipient count",
+        "independent synthetic body digests matched",
+        "graceful stop returned active sessions to zero"
+      ],
+      "tls": "TLSv1.2",
+      "twoDeliveryElapsedMs": 35.51,
+      "exit": 0
+    },
+    "gateway": {
+      "checks": [
+        "listener bound to IPv6 loopback",
+        "encrypted session validates certificate and address",
+        "AUTH advertisement matches profile",
+        "oversized SIZE declarations were refused before DATA",
+        "RSET allowed a fresh transaction on the same connection",
+        "two sessions completed allowed deliveries after rejecting an unrelated recipient",
+        "store observed correct per-session TLS, identity and recipient count",
+        "independent synthetic body digests matched",
+        "graceful stop returned active sessions to zero"
+      ],
+      "tls": "TLSv1.2",
+      "twoDeliveryElapsedMs": 32.52,
+      "exit": 0
+    },
+    "submission": {
+      "checks": [
+        "listener bound to IPv6 loopback",
+        "plaintext greeting offers STARTTLS and omits AUTH",
+        "encrypted session validates certificate and address",
+        "AUTH advertisement matches profile",
+        "unauthenticated sender rejected",
+        "invalid login rejected",
+        "oversized SIZE declarations were refused before DATA",
+        "RSET allowed a fresh transaction on the same connection",
+        "two sessions completed allowed deliveries after rejecting an unrelated recipient",
+        "store observed correct per-session TLS, identity and recipient count",
+        "independent synthetic body digests matched",
+        "graceful stop returned active sessions to zero"
+      ],
+      "tls": "TLSv1.2",
+      "twoDeliveryElapsedMs": 32.14,
+      "exit": 0
+    },
+    "documents": {
+      "checks": [
+        "listener bound to IPv6 loopback",
+        "encrypted session validates certificate and address",
+        "AUTH advertisement matches profile",
+        "unauthenticated sender rejected",
+        "invalid login rejected",
+        "oversized SIZE declarations were refused before DATA",
+        "RSET allowed a fresh transaction on the same connection",
+        "two sessions completed allowed deliveries after rejecting an unrelated recipient",
+        "store observed correct per-session TLS, identity and recipient count",
+        "independent synthetic body digests matched",
+        "graceful stop returned active sessions to zero"
+      ],
+      "tls": "TLSv1.2",
+      "twoDeliveryElapsedMs": 38.1,
+      "exit": 0
+    }
+  },
+  "passed": true,
+  "finishedUtc": "2026-12-07T07:11:43.347238+00:00"
+}

@@ -1,0 +1,58 @@
+--- a/src/Nager.SmtpServerCore/Tracing/TracingSmtpCommandVisitor.cs
++++ b/src/Nager.SmtpServerCore/Tracing/TracingSmtpCommandVisitor.cs
+@@ -1,8 +1,6 @@
+-using Nager.SmtpServerCore.Mail;
+ using Nager.SmtpServerCore.Protocol;
+ using System;
+ using System.IO;
+-using System.Linq;
+ 
+ namespace Nager.SmtpServerCore.Tracing
+ {
+@@ -33,7 +31,7 @@
+         /// <param name="command">The command that is being visited.</param>
+         protected override void Visit(AuthCommand command)
+         {
+-            _output.WriteLine("AUTH: Method={0}, Parameter={1}", command.Method, command.Parameter);
++            _output.WriteLine("AUTH: Method={0}", command.Method);
+         }
+ 
+         /// <summary>
+@@ -51,7 +49,7 @@
+         /// <param name="command">The command that is being visited.</param>
+         protected override void Visit(HeloCommand command)
+         {
+-            _output.WriteLine("HELO: DomainOrAddress={0}", command.DomainOrAddress);
++            _output.WriteLine("HELO");
+         }
+ 
+         /// <summary>
+@@ -60,7 +58,7 @@
+         /// <param name="command">The command that is being visited.</param>
+         protected override void Visit(EhloCommand command)
+         {
+-            _output.WriteLine("EHLO: DomainOrAddress={0}", command.DomainOrAddress);
++            _output.WriteLine("EHLO");
+         }
+ 
+         /// <summary>
+@@ -69,9 +67,7 @@
+         /// <param name="command">The command that is being visited.</param>
+         protected override void Visit(MailCommand command)
+         {
+-            _output.WriteLine("MAIL: Address={0} Parameters={1}", 
+-                command.Address.AsAddress(),
+-                string.Join(",", command.Parameters.Select(kvp => $"{kvp.Key}={kvp.Value}")));
++            _output.WriteLine("MAIL");
+         }
+ 
+         /// <summary>
+@@ -98,7 +94,7 @@
+         /// <param name="command">The command that is being visited.</param>
+         protected override void Visit(RcptCommand command)
+         {
+-            _output.WriteLine("RCPT: Address={0}", command.Address.AsAddress());
++            _output.WriteLine("RCPT");
+         }
+ 
+         /// <summary>

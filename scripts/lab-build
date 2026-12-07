@@ -1,0 +1,10 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+dotnet="tools/dotnet/dotnet"
+mkdir -p artifacts/lab
+export DOTNET_NOLOGO=1 DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_GENERATE_ASPNET_CERTIFICATE=false
+export DOTNET_CLI_HOME="$PWD/artifacts/lab/cli" DOTNET_CLI_UI_LANGUAGE=en-US NUGET_PACKAGES="$PWD/artifacts/lab/packages"
+"$dotnet" restore lab/SmtpLab.csproj --locked-mode --configfile tools/NuGet.Config | tee artifacts/lab/restore.log
+"$dotnet" build lab/SmtpLab.csproj -c Release --no-restore --nologo | tee artifacts/lab/build.log

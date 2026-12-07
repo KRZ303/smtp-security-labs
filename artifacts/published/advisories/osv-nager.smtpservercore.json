@@ -1,0 +1,15 @@
+{
+  "url": "https://api.osv.dev/v1/query",
+  "requested_at_utc": "2026-12-07T07:07:18+00:00",
+  "payload": {
+    "package": {
+      "name": "Nager.SmtpServerCore",
+      "ecosystem": "NuGet"
+    },
+    "version": "12.2.0"
+  },
+  "status": 200,
+  "sha256_uncompressed_body": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "records": [],
+  "record_count": 0
+}

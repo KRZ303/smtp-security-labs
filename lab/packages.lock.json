@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0": {
+      "Nager.SmtpServerCore": {
+        "type": "Direct",
+        "requested": "[12.2.0, 12.2.0]",
+        "resolved": "12.2.0",
+        "contentHash": "HJH+PW7VSXXN56J/2zHdO+fQaH7uTtvFakUBA3ZyeWzvel1tda5AEcyIuciQeRcKKnoYVoVePGLvL7ziOQa8uw=="
+      }
+    }
+  }
+}
