@@ -2,6 +2,8 @@
 
 **Decision date** 7 December 2026 · **Target** NuGet 12.2.0 · **Source** `9b7e63fb69bc37ae340a980b02256a451b981e7a`
 
+> For a one-page adoption decision, safe C# setup rules, and go-live checklist, read [README.md](README.md). This document is the full audit record and evidence archive.
+
 ## 1. Executive summary
 
 **Adopt with mandatory mitigations, solely as a private receiver behind a dedicated mail gateway.** Keep public SMTP reception and public authenticated submission at the gateway. For financial documents, acknowledge mail only after a durable quarantine accepts it. Make payment and supplier changes subject to a separate business authorization.
