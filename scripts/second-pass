@@ -1,0 +1,56 @@
+#!/bin/bash
+# Second-pass component verification for Nager.SmtpServerCore 12.2.0.
+# Compiles the pinned library sources into a console harness and runs it
+# in process. Opens no socket, starts no listener and makes no network call.
+#
+# The harness asserts an expected outcome for every check and exits non-zero
+# when any check does not match, so this script fails on a changed observation.
+#
+# Fresh output goes to artifacts/second-pass/ (git-ignored). The cited evidence
+# copy goes to artifacts/published/second-pass/ (tracked).
+set -euo pipefail
+
+root="$(cd "$(dirname "$0")/.." && pwd)"
+sdk="$root/tools/dotnet"
+export DOTNET_GENERATE_ASPNET_CERTIFICATE=false DOTNET_CLI_TELEMETRY_OPTOUT=1
+export DOTNET_CLI_HOME="$root/artifacts/baseline/cli" DOTNET_CLI_UI_LANGUAGE=en-US
+export DOTNET_NOLOGO=1
+
+fresh="$root/artifacts/second-pass"
+published="$root/artifacts/published/second-pass"
+mkdir -p "$fresh" "$published"
+
+if [[ ! -x "$sdk/dotnet" ]]; then
+    echo "Expected the project-local SDK at $sdk/dotnet. Run scripts/setup-dotnet.sh first." >&2
+    exit 1
+fi
+
+project="$root/tests/second-pass/second-pass.csproj"
+
+"$sdk/dotnet" build "$project" -v q --nologo > "$fresh/build.log" 2>&1 || {
+    echo "Build failed. See $fresh/build.log" >&2
+    tail -30 "$fresh/build.log" >&2
+    exit 1
+}
+
+status=0
+"$sdk/dotnet" run --project "$project" --no-launch-profile > "$fresh/results.txt" 2>&1 || status=$?
+
+cat "$fresh/results.txt"
+
+cp "$fresh/results.txt" "$published/results.txt"
+cp "$fresh/build.log" "$published/build.log"
+
+echo
+echo "Fresh output:     $fresh/results.txt"
+echo "Published copy:   $published/results.txt"
+echo "Build log:        $fresh/build.log"
+
+if [[ $status -ne 0 ]]; then
+    echo
+    echo "FAILED: the harness reported checks that did not match their expected outcomes." >&2
+    exit "$status"
+fi
+
+echo
+echo "All second-pass checks matched their expected outcomes."

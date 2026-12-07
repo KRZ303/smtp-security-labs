@@ -1,0 +1,105 @@
+=== Nager.SmtpServerCore 12.2.0 second-pass component verification ===
+=== in-process only: no socket, no listener, no network ===
+
+--- A: quoted local-part control characters ---
+[PASS] A/CR/LF: User="a\x0D\x0Ab" AsAddress="a\x0D\x0Ab@example.com"
+[PASS] A/NUL: User="a\x00b" AsAddress="a\x00b@example.com"
+[PASS] A/plain control: User="ab" AsAddress="ab@example.com"
+
+--- B: unrecognized escape raises out of the parser ---
+[PASS] B/MAIL FROM:<"a\qb"@example.com>: expected RegexParseException, observed RegexParseException: Invalid pattern 'a\qb' at offset 3. Unrecognized escape sequence \q.
+[PASS] B/MAIL FROM:<"a\db"@example.com>: expected RegexParseException, observed RegexParseException: Invalid pattern 'a\db' at offset 3. Unrecognized escape sequence \d.
+[PASS] B/MAIL FROM:<"a\wb"@example.com>: expected RegexParseException, observed RegexParseException: Invalid pattern 'a\wb' at offset 3. Unrecognized escape sequence \w.
+
+--- C: multi-segment MAIL with ESMTP parameter ---
+[PASS] C/2seg/SIZE=100: expected NotImplementedException, observed NotImplementedException: The method or operation is not implemented.
+[PASS] C/2seg/BODY=8BITMIME: expected NotImplementedException, observed NotImplementedException: The method or operation is not implemented.
+[PASS] C/2seg/SMTPUTF8: expected NotImplementedException, observed NotImplementedException: The method or operation is not implemented.
+[PASS] C/control/SIZE=100 1seg: parsed=True cmd=MAIL
+[PASS] C/control/BODY=8BITMIME 1seg: parsed=True cmd=MAIL
+[PASS] C/control/SMTPUTF8 1seg: parsed=True cmd=MAIL
+[PASS] C/control/no-param 2seg: parsed=True cmd=MAIL
+
+--- D: multi-segment verb comparison ---
+[PASS] D/direct: expected IndexOutOfRangeException, observed IndexOutOfRangeException
+[PASS] D/parser EHLO 8KB 2seg: expected IndexOutOfRangeException, observed IndexOutOfRangeException: Index was outside the bounds of the array.
+
+--- E: DelegatingUserAuthenticator overloads ---
+[PASS] E/Action overload: Action<string,string> overload result for wrong password
+[PASS] E/Func overload: Func<string,string,bool> overload result for wrong password
+
+--- F: Add(T) shared instance + DisposableContainer ---
+[PASS] F/same reference: CreateInstance returns the same object twice
+[PASS] F/disposed: shared instance disposed after one DisposableContainer use
+[PASS] F/second call: expected ObjectDisposedException, observed ObjectDisposedException: Cannot access a disposed object.
+Object name: 'DisposableAuthenticator'.
+
+--- G: AUTH PLAIN credential splitting via AuthCommand ---
+[PASS] G/authzid present/extracted: TryExtractFromBase64 returned True
+[PASS] G/authzid present/user: expected="user" observed="user"
+[PASS] G/authzid present/pass: expected="pass" observed="pass"
+[PASS] G/no authzid/extracted: TryExtractFromBase64 returned True
+[PASS] G/no authzid/user: expected="user" observed="user"
+[PASS] G/no authzid/pass: expected="pass" observed="pass"
+[PASS] G/three separators/extracted: TryExtractFromBase64 returned True
+[PASS] G/three separators/user: expected="b\x00c" observed="b\x00c"
+[PASS] G/three separators/pass: expected="d" observed="d"
+[PASS] G/empty fields/extracted: TryExtractFromBase64 returned True
+[PASS] G/empty fields/user: expected="" observed=""
+[PASS] G/empty fields/pass: expected="" observed=""
+
+--- H: parser whitespace classification ---
+[PASS] H/byte9: IsWhiteSpace(9)
+[PASS] H/byte10: IsWhiteSpace(10)
+[PASS] H/byte11: IsWhiteSpace(11)
+[PASS] H/byte12: IsWhiteSpace(12)
+[PASS] H/byte13: IsWhiteSpace(13)
+[PASS] H/byte32: IsWhiteSpace(32)
+[PASS] H/byte65: IsWhiteSpace(65) is not whitespace
+
+--- I: bare-LF framing through the real read loop ---
+[PASS] I/one line: read loop returned a single line: "MAIL FROM:<a@b.com>\x0ARCPT TO:<victim@target.com>"
+[PASS] I/parses as MAIL: parsed command=MAIL
+
+--- J: trailing input acceptance ---
+[PASS] J/RCPT with DSN params: parsed=True cmd=RCPT
+[PASS] J/AUTH with trailing: parsed=True cmd=AUTH
+[PASS] J/QUIT with trailing: parsed=False cmd=
+
+--- K: MAIL parameter handling ---
+[PASS] K/malformed trailing/count: expected=0 observed=0
+[PASS] K/valueless SIZE/count: expected=1 observed=1
+[PASS] K/valueless SIZE/null: SIZE maps to null
+[PASS] K/valid SIZE/count: expected=1 observed=1
+[PASS] K/valid SIZE/size: expected="100" observed="100"
+
+--- L: real ReadLineAsync framing (expected: no defect) ---
+[PASS] L/short line 4B: terminator found=True length=16 expected=16 err=-
+[PASS] L/5KB 64B: terminator found=True length=5000 expected=5000 err=-
+[PASS] L/5KB 4096B: terminator found=True length=5000 expected=5000 err=-
+
+--- M: real ReadDotBlockAsync framing (expected: no defect) ---
+[PASS] M/chunk1: terminator found=True length=18 err=-
+[PASS] M/chunk2: terminator found=True length=18 err=-
+[PASS] M/chunk3: terminator found=True length=18 err=-
+[PASS] M/chunk5: terminator found=True length=18 err=-
+[PASS] M/chunk64: terminator found=True length=18 err=-
+
+--- N: empty DATA body (expected: no defect) ---
+[PASS] N/Build: length=0
+
+--- O: Strict oversized DATA ---
+[PASS] O/throws SizeLimitExceeded: ReadDotBlockAsync raised SmtpResponseException under Strict
+[PASS] O/next read also throws: the same size check fires on the next command read, so the session closes and no command executes on the leftover body
+
+--- P: option and endpoint defaults ---
+[PASS] P/size Length: Length=0
+[PASS] P/size Handling: Handling=Ignore
+[PASS] P/command timeout unreachable: CommandWaitTimeout=00:05:00 > SessionTimeout=00:02:00
+[PASS] P/ServerName null: ServerName=<null>
+[PASS] P/AuthenticationRequired: AuthenticationRequired=False
+[PASS] P/AllowUnsecureAuthentication: AllowUnsecureAuthentication=False
+[PASS] P/SslProtocols: SslProtocols=Tls12
+
+=== checks=67 failures=0 ===
+All checks matched their expected outcomes.

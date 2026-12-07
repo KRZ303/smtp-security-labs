@@ -4,7 +4,13 @@
 
 **Use this release only as a private receiver behind a dedicated mail gateway.** The lab verified a dedicated gateway identity over TLS. The deployed service still needs to demonstrate recipient integrity, correct message framing, and durable storage before acknowledging mail. [Production acceptance criteria](SECURITY-ASSESSMENT.md#25-final-adoption-acceptance-criteria)
 
-The assessment covers the June 19, 2026 NuGet release at commit `9b7e63fb69bc37ae340a980b02256a451b981e7a`. It records 15 findings, the conditions under which they matter, and the limits of the evidence. The [findings table](SECURITY-ASSESSMENT.md#11-findings-summary-table) distinguishes package behavior from production impact.
+The assessment covers the June 19, 2026 NuGet release at commit `9b7e63fb69bc37ae340a980b02256a451b981e7a`. It records 25 findings, the conditions under which they matter, and the limits of the evidence. The [findings table](SECURITY-ASSESSMENT.md#11-findings-summary-table) distinguishes package behavior from production impact.
+
+A [second-pass component harness](research/second-pass.md) added findings 016–025 and supplied component evidence for 012. It compiled the pinned sources and exercised the parser, the pipe helpers, the authenticator wrappers, the service provider and the option builders in process. It opened no socket and started no listener, so no second-pass finding has listener-level evidence and the demonstrated impact is the affected session.
+
+The harness source, runner and raw output are tracked, so every executed row can be rerun with `scripts/second-pass`. Each check asserts an expected outcome and the run exits non-zero when any check does not match, so it works as a verification gate. The current run reports 67 checks and no failures. [Method and reach of each check](research/second-pass.md#how-each-check-reaches-the-code-under-test) records what each check executes and what it does not.
+
+Three of the new findings are source-backed leads with component evidence: a public authenticator constructor accepts every credential (016), three parser paths raise exceptions the session loop does not catch (017), and services registered as instances are disposed after first use (019). The same pass did not reproduce a framing or end-of-input failure.
 
 | Verification | Result |
 |---|---|
