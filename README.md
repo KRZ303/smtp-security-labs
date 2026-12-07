@@ -10,7 +10,7 @@ A [second-pass component harness](research/second-pass.md) added findings 016–
 
 The harness source, runner and raw output are tracked, so every executed row can be rerun with `scripts/second-pass`. Each check asserts an expected outcome and the run exits non-zero when any check does not match, so it works as a verification gate. The current run reports 67 checks and no failures. [Method and reach of each check](research/second-pass.md#how-each-check-reaches-the-code-under-test) records what each check executes and what it does not.
 
-Three of the new findings are source-backed leads with component evidence: a public authenticator constructor accepts every credential (016), three parser paths raise exceptions the session loop does not catch (017), and services registered as instances are disposed after first use (019). The same pass did not reproduce a framing or end-of-input failure.
+Three of the new findings are source-backed leads with component evidence: a public authenticator constructor accepts every credential (016), two parser paths raise exceptions the session loop does not catch (017), and services registered as instances are disposed after first use (019). The same pass did not reproduce a framing or end-of-input failure.
 
 | Verification | Result |
 |---|---|

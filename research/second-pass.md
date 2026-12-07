@@ -107,6 +107,8 @@ These checks did not reproduce a defect. They bound existing findings rather tha
 
 The last row matters for finding 006. `DataCommand` swallows the exception and returns `false` without writing a reply, so the client receives nothing in response to `DATA`. The session does not continue into command execution on the leftover body, because the same size check fires on the next read and closes the session. Command injection through the leftover body is therefore not established.
 
+The 1-byte through 64-byte DATA chunk checks did not reproduce 013 because `PipeReader.Create` copies stream reads into contiguous 4 KiB memory segments rather than separate `ReadOnlySequence` segments. `BuffersExtension.TryFind` only encounters multi-segment delimiter splits when a delimiter straddles pipe segment boundaries.
+
 ## Scope notes on individual findings
 
 - **012** — the control-character evidence above is component evidence for the existing finding. Injection is reachable only where a consumer renders the envelope address into a header, a log line, an SMTP reply or an outbound `RCPT TO:` line. No routing impact was established.
@@ -114,13 +116,13 @@ The last row matters for finding 006. `DataCommand` swallows the exception and r
 - **018** — `IndexOutOfRangeException` is a managed bounds exception. The runtime raises it before any read occurs, so no out-of-bounds memory read or memory disclosure is established.
 - **020** — with `AuthenticationRequired=true`, `MailCommand` rejects an unauthenticated `MAIL` and returns `false`, and `SmtpSession.ExecuteAsync` does not advance to the states permitting `RCPT` and `DATA`. No authentication bypass was found. The finding is a deployment-policy and hardening risk.
 - **022** — a malformed parameter loses the declared-size check, but a client can omit `SIZE` in any case, and `PipeReaderExtensions.cs:40` checks buffered bytes separately under `Strict` handling. No DATA byte-limit bypass is established.
-- **023** — the AUTH PLAIN check invokes the library's own private `AuthCommand.TryExtractFromBase64` by reflection on a real `AuthCommand` instance and reads the resulting `_user` and `_password`. It does not execute `AuthCommand.ExecuteAsync`, so it does not show the credentials reaching an authenticator.
+- **023** — the AUTH PLAIN check invokes the library's own private `AuthCommand.TryExtractFromBase64` by reflection on a real `AuthCommand` instance and reads the resulting `_user` and `_password`. It does not execute `AuthCommand.ExecuteAsync`, so it does not show the credentials reaching an authenticator. Source review also shows that invalid `AUTH PLAIN` base64 writes two `535` replies (`AuthCommand.cs:122` and `:58`) without incrementing `AuthenticationAttempts`.
 - **021** — the bare-LF check drives `PipeReaderExtensions.ReadLineAsync` over a chunked stream and confirms that a payload containing a bare LF between two commands is returned as one line, which `SmtpParser.TryMake` then parses as a single `MAIL`. It does not exercise the listener or the state machine.
-- **024** — `SmtpSessionManager.cs:66–69` catches faults raised inside the session block and reports them through `OnSessionFaulted`, so those faults are observable. The supported issue is that the permit wait at line 48 precedes the `try`, so cancellation there skips the cleanup in the `finally`.
+- **024** — `SmtpSessionManager.cs:66–69` catches faults raised inside the session block and reports them through `OnSessionFaulted`, so those faults are observable. The supported issue is that the permit wait at line 48 precedes the `try`, so cancellation there skips the cleanup in the `finally`. Line 48 also passes `cancellationToken` rather than `linkedTokenSource.Token`, so `SessionTimeout` never cancels a queued permit wait.
 
 ## Source-only observations
 
 Findings 020 and 024 rest partly on source reading rather than execution.
 
 - `EndpointDefinitionBuilder.cs:22–29` sets `SessionTimeout` and `SupportedSslProtocols` only, so `AuthenticationRequired` keeps its default of `false`. `Protocol/MailCommand.cs:41` holds the library's only authentication check. `RcptCommand` and `DataCommand` hold none, and `StateMachine/SmtpStateTable.cs` registers `MAIL`, `RCPT` and `DATA` without an acceptance condition.
-- `SmtpSessionManager.cs:48` awaits the session permit before the `try` block at line 50, while the `finally` at lines 70–77 is the only place that disposes the pipe. `SmtpSessionManager.cs:36` wraps `RunAsync` in a bare `ContinueWith` that does not propagate the antecedent exception. `Add(handle)` at line 34 publishes the handle before `CompletionTask` is assigned.
+- `SmtpSessionManager.cs:48` awaits the session permit before the `try` block at line 50, while the `finally` at lines 70–77 is the only place that disposes the pipe. Line 48 also passes `cancellationToken` rather than `linkedTokenSource.Token`, so `SessionTimeout` does not cancel a queued permit wait. `SmtpSessionManager.cs:36` wraps `RunAsync` in a bare `ContinueWith` that does not propagate the antecedent exception. `Add(handle)` at line 34 publishes the handle before `CompletionTask` is assigned.
